@@ -1,7 +1,874 @@
 {
-  "generatedAt": "2026-12-14T21:46:08.721Z",
-  "count": 2579,
+  "generatedAt": "2026-12-15T15:48:53.468Z",
+  "count": 2524,
   "items": [
+    {
+      "title": "【ロッテ】佐藤都志也「速い系をマークしながら、外から入ってくるスライダーはカチンと」思い描いた日本Ｓでの“先輩撃ち”(スポーツ報知)",
+      "summary": "ロッテ・佐藤都志也捕手（２８）が１５日、巨人・船迫大雅投手（３０）と福島・いわき市内でのトークショー「福島ｄｅトーク２０２６」に出席した。【写真】ロッテの黒木知宏コーチ 美人娘「ジョニ子」と親子ショッ",
+      "link": "https://news.yahoo.co.jp/articles/a3515a5be10913a7a83bf7cd7c804bcdfad63bad?source=rss",
+      "pubDate": "2026-12-15T13:40:49.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "marines"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/a3515a5be10913a7a83bf7cd7c804bcdfad63bad?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【巨人】船迫大雅の“推し”選手は？「馬力がすごい」「自分が日本車だとしたら…」ロッテ・佐藤とトークショー(スポーツ報知)",
+      "summary": "巨人・船迫大雅投手（３０）が１５日、ロッテ・佐藤都志也捕手（２８）と福島・いわき市内でのトークショー「福島ｄｅトーク２０２６」に出席した。【写真】HIKESHI賞受賞の船迫大雅 マイ消火器持参で表彰式",
+      "link": "https://news.yahoo.co.jp/articles/4b1fd994688f99c3b6bf892699184e1151459194?source=rss",
+      "pubDate": "2026-12-15T13:28:27.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "giants"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/4b1fd994688f99c3b6bf892699184e1151459194?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【ＤｅＮＡ】宗佑磨が入団会見 オリックスからＦＡ加入、４年総額６億円「日本一の目標に全力で」(カナロコ by 神奈川新聞)",
+      "summary": "オリックスから国内フリーエージェント（ＦＡ）権を行使して横浜ＤｅＮＡに加入した宗佑磨内野手（３０）が１５日、横浜市中区の球団事務所で入団会見に臨んだ。横浜の地を拠点にプレーするのは横浜隼人高時代以来。",
+      "link": "https://news.yahoo.co.jp/articles/2e1e937c1efd04004bc9628f9a163815cc078aa5?source=rss",
+      "pubDate": "2026-12-15T13:10:33.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "baystars"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/2e1e937c1efd04004bc9628f9a163815cc078aa5?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【広島】秋山翔吾のディナー＆トークショーに全国から３３１人が参加(東スポWEB)",
+      "summary": "今年も全国から熱狂的ファンが広島に集結した。広島・秋山翔吾外野手（38）が15日、市内の「ホテルグランヴィア広島」で「ディナー＆トークショー2026」を開催した。 今年で3回目を迎え、オフの恒例イベン",
+      "link": "https://news.yahoo.co.jp/articles/287ef36b6e42343d34ab09ad4c387b3dacbc8800?source=rss",
+      "pubDate": "2026-12-15T13:05:25.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "carp"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/287ef36b6e42343d34ab09ad4c387b3dacbc8800?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【今日のオリックス・バファローズ】12月15日に発表された契約更改選手一覧",
+      "summary": "オリックス・バファローズは15日、契約更改を行った選手を以下のとおりで正式発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306280/",
+      "pubDate": "2026-12-15T12:20:37.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "buffaloes"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306280/"
+        }
+      ]
+    },
+    {
+      "title": "【今日の東京ヤクルトスワローズ】12月15日に発表された契約更改選手一覧",
+      "summary": "東京ヤクルトスワローズは15日、契約更改を行った選手を以下のとおりで正式発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306287/",
+      "pubDate": "2026-12-15T12:10:25.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "swallows"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306287/"
+        }
+      ]
+    },
+    {
+      "title": "【今日の読売ジャイアンツ】12月15日に発表された契約更改選手一覧",
+      "summary": "読売ジャイアンツは15日、契約更改を行った選手を以下のとおりで正式発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306285/",
+      "pubDate": "2026-12-15T12:00:14.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "giants"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306285/"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】沢村賞の高橋遥人はサポートに感謝のＶ旅行「喜んでいる姿を見てまた頑張ろうと」(日刊スポーツ)",
+      "summary": "セ・リーグ連覇の阪神が15日、関西空港からハワイ優勝旅行に出発した。 高橋遥人投手（31）は昨年に続くハワイだが、今年は沢村賞を獲得するなど大活躍しての参加。【写真】優勝旅行に笑顔で出発する阪神ナイン",
+      "link": "https://news.yahoo.co.jp/articles/a1e5e406c7bf67ad4c6f7c98c05bc6a192b9b2da?source=rss",
+      "pubDate": "2026-12-15T11:15:36.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/a1e5e406c7bf67ad4c6f7c98c05bc6a192b9b2da?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】過去最多400人！大名Ｖ旅行 選手会長の村上頌樹「食べたいもの多すぎ…全部制覇を」(日刊スポーツ)",
+      "summary": "セ・リーグ連覇の阪神が15日、ハワイ優勝旅行に出発した。夕方に関西国際空港から出国。昨年を上回る過去最大規模の約400人が参加する。【写真】飛行機の模型を贈呈され喜ぶ村上 選手会長の村上頌樹投手（28",
+      "link": "https://news.yahoo.co.jp/articles/0b3163301761fbb2cd05ff1b53d8ed999ada794a?source=rss",
+      "pubDate": "2026-12-15T11:13:50.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/0b3163301761fbb2cd05ff1b53d8ed999ada794a?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】藤川監督がハワイ出発に感無量「これだけ目指してペナント頑張った。最高の旅に」(日刊スポーツ)",
+      "summary": "セ・リーグ連覇の阪神が15日、関西空港からチャーター機でハワイ優勝旅行に出発した。昨年を上回る過去最大規模の約400人が参加する。【写真】優勝旅行の出発式で花束を受け取る藤川監督 JALによる出発セレ",
+      "link": "https://news.yahoo.co.jp/articles/e2f64b130c579412c40db39cd41bb0d2f17c2c53?source=rss",
+      "pubDate": "2026-12-15T11:12:06.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/e2f64b130c579412c40db39cd41bb0d2f17c2c53?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】大竹耕太郎５度目のハワイＶ旅行、やはり雨が心配「瞑想、山登り…晴れた日に」(日刊スポーツ)",
+      "summary": "セ・リーグ連覇の阪神が15日、関西空港からチャーター機でハワイ優勝旅行に出発した。昨年を上回る過去最大規模の約400人が参加する。【写真】優勝旅行に笑顔で出発する阪神ナイン 大竹耕太郎投手（32）は阪",
+      "link": "https://news.yahoo.co.jp/articles/a1a81f596e7ce477a78cd81727cdf43ce0bcbfba?source=rss",
+      "pubDate": "2026-12-15T11:11:42.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/a1a81f596e7ce477a78cd81727cdf43ce0bcbfba?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "DeNA社長が明かした「ニーズと一致」 “地元”だけじゃない…FAで宗佑磨を獲得したワケ",
+      "summary": "オリックスから国内フリーエージェント（FA）権を行使してDeNAに移籍した宗佑磨内野手が15日、横浜市内の球団事務所で入団会見に臨んだ。4年6億円の大型契約で獲得した理由を、同席した木村洋太代表取締役社長兼チーム統括本部長が明かした。",
+      "link": "https://full-count.jp/2026/12/15/post2060586/",
+      "pubDate": "2026-12-15T10:06:41.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "baystars"
+      ],
+      "topics": [
+        "trade",
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2060586/"
+        }
+      ]
+    },
+    {
+      "title": "石川雅規以来の左腕2桁勝利…！ヤクルトの“新エース左腕”が契約更改 来季は「15勝、最多勝のタイトルを獲りたい」",
+      "summary": "東京ヤクルトスワローズは15日、山野太一投手が2027年シーズンに向けて契約更改を行ったと発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306330/",
+      "pubDate": "2026-12-15T10:00:47.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "swallows"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306330/"
+        }
+      ]
+    },
+    {
+      "title": "将来期待の”20歳プロスペクト”が流出危機…？ソフトバンク・森下暢仁のFA人的補償候補を予想 台湾WL打率.459の逸材",
+      "summary": "広島東洋カープからフリーエージェント（FA）権を行使した森下暢仁が、福岡ソフトバンクホークスへの移籍を決断した。森下は旧所属球団での年俸順位からAランクに該当するとみられ、広島は金銭補償（旧年俸の80％）、または人的補償と金銭補償（同50％…",
+      "link": "https://www.baseballchannel.jp/npb/306337/",
+      "pubDate": "2026-12-15T10:00:29.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "hawks"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306337/"
+        }
+      ]
+    },
+    {
+      "title": "阪神・小島和哉の人的補償候補は？ “昨季ファーム4冠”の25歳右腕に注目 一軍登板ゼロもローテ入り期待",
+      "summary": "千葉ロッテマリーンズからフリーエージェント（FA）権を行使した小島和哉が、阪神タイガースへの移籍を決断した。小島は旧所属球団の年俸順位でBランクに該当するとみられ、ロッテは金銭補償（旧年俸の60％）、または人的補償と金銭補償（同40％）のい…",
+      "link": "https://www.baseballchannel.jp/npb/306320/",
+      "pubDate": "2026-12-15T09:30:50.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306320/"
+        }
+      ]
+    },
+    {
+      "title": "初の開幕投手も4勝12敗…ヤクルトの“エース候補右腕”が契約更改 来季巻き返しへ「一つでも負けを少なくしたい」",
+      "summary": "東京ヤクルトスワローズは15日、吉村貢司郎投手が2027年シーズンに向けて契約更改を行ったと発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306332/",
+      "pubDate": "2026-12-15T09:30:20.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "swallows"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306332/"
+        }
+      ]
+    },
+    {
+      "title": "織田翔希の巨人入団“タイムリミット” 松井監督が直接出馬…DeNAドラ3と異なる事情",
+      "summary": "巨人の松井秀喜監督が14日、ドラフト1位で指名した織田翔希投手との入団交渉のため、横浜高を訪れた。10月22日の指名から53日が経過し、米ニューヨークから急きょ帰国した指揮官が直接出馬。高校から米球界に挑む意向を示してきた18歳の右腕を、巨…",
+      "link": "https://full-count.jp/2026/12/15/post2060568/",
+      "pubDate": "2026-12-15T09:30:09.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "giants",
+        "baystars"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2060568/"
+        }
+      ]
+    },
+    {
+      "title": "東海ラジオ、ガッツナイターに井端弘和氏が4年ぶりに復帰すると発表",
+      "summary": "東海ラジオは15日、2027年プロ野球シーズンの「ガッツナイター」に井端弘和氏が4年ぶりに復帰すると発表した。 井端氏は中日ドラゴンズの名ショートとして2000年代の黄金時代を築き、2023年から26年まで野球日本代 […]",
+      "link": "https://baseballking.jp/ns/715351/",
+      "pubDate": "2026-12-15T09:07:16.000Z",
+      "source": "BASEBALL KING",
+      "sourceId": "baseballking",
+      "teams": [
+        "dragons"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "BASEBALL KING",
+          "sourceId": "baseballking",
+          "link": "https://baseballking.jp/ns/715351/"
+        }
+      ]
+    },
+    {
+      "title": "現ドラ移籍で完全覚醒…！巨人加入の“最優秀中継ぎ右腕”が契約更改 日ハム時代10登板から2年で123登板",
+      "summary": "読売ジャイアンツは15日、田中瑛斗投手が2027年シーズンに向けて契約更改を行ったと発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306316/",
+      "pubDate": "2026-12-15T09:00:15.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "giants"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306316/"
+        }
+      ]
+    },
+    {
+      "title": "ヤクルトドラフトで即戦力、現ドラで関根を獲得 来季は熾烈な外野手争いの予感",
+      "summary": "ヤクルトの来季の外野手争いは熾烈な予感だ。 10月に開催されたプロ野球ドラフト会議では1位・藤澤涼介（東京ガス）、2位・佐藤悠太（東北福祉大）は即戦力候補の外野手で、現役ドラフトでDeNAから関根大気を獲得した。 […]",
+      "link": "https://baseballking.jp/ns/715266/",
+      "pubDate": "2026-12-15T09:00:00.000Z",
+      "source": "BASEBALL KING",
+      "sourceId": "baseballking",
+      "teams": [
+        "swallows"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "BASEBALL KING",
+          "sourceId": "baseballking",
+          "link": "https://baseballking.jp/ns/715266/"
+        }
+      ]
+    },
+    {
+      "title": "井端弘和氏、侍ジャパン監督→4年ぶり“復帰” 東海ラジオ発表…実現した超豪華布陣",
+      "summary": "TOKAI RADIOは15日、2027年シーズンのプロ野球中継番組「ガッツナイター」のレギュラー解説陣を発表し、野球日本代表「侍ジャパン」前監督の井端弘和氏が4年ぶりに復帰することを明らかにした。",
+      "link": "https://full-count.jp/2026/12/15/post2060562/",
+      "pubDate": "2026-12-15T08:59:05.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2060562/"
+        }
+      ]
+    },
+    {
+      "title": "「公式からの卒業発表」 オフに飛び込んだチアの大量退団…竜党落胆「泣きそう」",
+      "summary": "中日のオフィシャルパフォーマンスチーム「チアドラゴンズ」は15日、公式SNSで、リーダーのMIZUKIら6人が今季限りで卒業すると発表した。球団が来季のメンバーを発表してから3日後のことだった。「え？ マジかよ…MEI…」「リーダーに加えて…",
+      "link": "https://full-count.jp/2026/12/15/post2060555/",
+      "pubDate": "2026-12-15T08:56:20.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "dragons"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2060555/"
+        }
+      ]
+    },
+    {
+      "title": "広島から戦力外…「通訳で残らないか」 31歳右腕が引退決断、忘れがたい「一生の宝」",
+      "summary": "今オフに広島を戦力外となったケムナ誠投手が15日、自身のインスタグラムを更新し、現役引退を表明した。10月24日の戦力外通告から52日。広島一筋でプレーした31歳右腕は「下手くそすぎたのにここまでやれたの奇跡です笑」と、9年間のプロ生活を振…",
+      "link": "https://full-count.jp/2026/12/15/post2060539/",
+      "pubDate": "2026-12-15T08:32:23.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "carp"
+      ],
+      "topics": [
+        "trade",
+        "retirement"
+      ],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2060539/"
+        }
+      ]
+    },
+    {
+      "title": "阪神・小島和哉の人的補償候補は？ “防御率0.76の実績持つ25歳左腕”も流出危機 今季わずか1登板",
+      "summary": "千葉ロッテマリーンズからフリーエージェント（FA）権を行使した小島和哉が、阪神タイガースへの移籍を決断した。小島は旧所属球団の年俸順位でBランクに該当するとみられ、ロッテは金銭補償（旧年俸の60％）、または人的補償と金銭補償（同40％）のい…",
+      "link": "https://www.baseballchannel.jp/npb/306197/",
+      "pubDate": "2026-12-15T08:30:09.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306197/"
+        }
+      ]
+    },
+    {
+      "title": "阪神・髙橋遥人、無双投球でリーグ連覇に貢献 坂口智隆氏「来年しっかり…」",
+      "summary": "7日にフジテレビONEで放送された『プロ野球ニュース2026』に出演した野村弘樹氏と坂口智隆氏が、阪神・髙橋遥人について言及した。 野村氏は「貯金13ですからね。前半戦は無双状態でしたから、本当に素晴らしいなという感 […]",
+      "link": "https://baseballking.jp/ns/715328/",
+      "pubDate": "2026-12-15T08:30:00.000Z",
+      "source": "BASEBALL KING",
+      "sourceId": "baseballking",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "BASEBALL KING",
+          "sourceId": "baseballking",
+          "link": "https://baseballking.jp/ns/715328/"
+        }
+      ]
+    },
+    {
+      "title": "日本最終年は躍動→米復帰後に防御率9点台 元燕助っ人が韓国で復活…掴んだ2億円契約",
+      "summary": "日本を去って2年、韓国で好待遇を手にした。韓国プロ野球（KBO）のロッテ・ジャイアンツは11日、元ヤクルトのエルビン・ロドリゲス投手と総額130万ドル（約2億800万円）で再契約したと発表した。昨季はメジャーで防御率9.15と苦しんだ28歳…",
+      "link": "https://full-count.jp/2026/12/15/post2060275/",
+      "pubDate": "2026-12-15T08:25:04.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "marines",
+        "giants",
+        "swallows"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2060275/"
+        }
+      ]
+    },
+    {
+      "title": "ソフトバンク・森下暢仁の人的補償候補は？ “打率.095の日本一戦士”も流出危機 今季103試合出場",
+      "summary": "広島東洋カープからフリーエージェント（FA）権を行使した森下暢仁が、福岡ソフトバンクホークスへの移籍を決断した。森下は旧所属球団での年俸順位からAランクに該当するとみられ、広島は金銭補償（旧年俸の80％）、または人的補償と金銭補償（同50％…",
+      "link": "https://www.baseballchannel.jp/npb/306305/",
+      "pubDate": "2026-12-15T08:15:58.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "hawks"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306305/"
+        }
+      ]
+    },
+    {
+      "title": "読売ジャイアンツ（巨人） 2026年契約更改選手・未更改選手一覧",
+      "summary": "【巨人の2026年契約更改選手一覧】オフシーズンに突入したプロ野球。好成績を残し高額年俸を勝ち取る選手もいれば、成績が振るわず年俸がダウンしてしまう選手もいる。ここでは、読売ジャイアンツが発表した今季の契約更改選手の一覧をまとめている。",
+      "link": "https://www.baseballchannel.jp/npb/giants/300313/",
+      "pubDate": "2026-12-15T08:00:47.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "giants"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/giants/300313/"
+        }
+      ]
+    },
+    {
+      "title": "松井監督が持ち出した“禁断の名前” ド軍番記者チクリ…織田争奪戦で起きた「皮肉」",
+      "summary": "横浜高の最速157キロ右腕・織田翔希投手を巡る日米球団の“争奪戦”で、思わぬ「皮肉」が注目を集めている。巨人の松井秀喜監督が横浜高を訪問して織田と対面し、自らの代名詞である「背番号55」を提示した際、かつて同番号を背負ったメジャーの名投手を…",
+      "link": "https://full-count.jp/2026/12/15/post2050416/",
+      "pubDate": "2026-12-15T07:55:10.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "baystars",
+        "giants"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2050416/"
+        }
+      ]
+    },
+    {
+      "title": "ロッテ・井上広大が「MARINES LINKS」の一環で千葉市の小学校を訪問 児童583人の大歓迎に「めちゃくちゃ元気をもらった」",
+      "summary": "千葉ロッテマリーンズは15日、マリーンズ算数ドリル令和8年度冬季号を発行し、千葉市内の国公立小学校110校に無償配布したことを発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306289/",
+      "pubDate": "2026-12-15T07:45:59.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "marines"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306289/"
+        }
+      ]
+    },
+    {
+      "title": "初の規定打席到達から一転…オリックスの“元巨人内野手”が契約更改 今季は16試合に「今シーズンは何もできなかった」",
+      "summary": "オリックス・バファローズは15日、廣岡大志内野手が2027年シーズンに向けて契約更改を行ったと発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306265/",
+      "pubDate": "2026-12-15T07:00:57.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "buffaloes",
+        "giants"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306265/"
+        }
+      ]
+    },
+    {
+      "title": "巨人・田中瑛、2倍増1億300万円で更改「救援陣の価値の基準に」 現ドラ3人目の大台突破",
+      "summary": "巨人の田中瑛斗投手が15日、東京都内の球団事務所で契約更改交渉に臨み、今季年俸4650万円から5650万円増の1億300万円でサインした。「素直に嬉しいですし、今までにないぐらいいい評価をしていただいた」と表情を緩めた。（金額は推定）",
+      "link": "https://full-count.jp/2026/12/15/post2058220/",
+      "pubDate": "2026-12-15T06:10:23.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "giants"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2058220/"
+        }
+      ]
+    },
+    {
+      "title": "ロッテ・井上広大「めちゃくちゃ元気をもらった」マリーンズ算数ドリルの贈呈式に参加",
+      "summary": "ロッテは15日、マリーンズ算数ドリル令和8年度冬季号を発行し、千葉市内の国公立小学校110校に無償で配布したことを発表した。 また、に社会貢献活動プロジェクト「MARINES LINKS」の一環として、井上広大選手が […]",
+      "link": "https://baseballking.jp/ns/715330/",
+      "pubDate": "2026-12-15T06:05:45.000Z",
+      "source": "BASEBALL KING",
+      "sourceId": "baseballking",
+      "teams": [
+        "marines"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "BASEBALL KING",
+          "sourceId": "baseballking",
+          "link": "https://baseballking.jp/ns/715330/"
+        }
+      ]
+    },
+    {
+      "title": "オリ→DeNAにFA加入の宗佑磨、背番号「1」に決定 4年6億円…「横浜の1番は宗だと示したい」",
+      "summary": "オリックスから国内フリーエージェント（FA）権を行使し、DeNAへ移籍した宗佑磨内野手が15日、横浜市内の球団事務所で入団会見に臨んだ。4年6億円の大型契約（金額は推定）。高校時代（横浜隼人高）を過ごしたゆかりの地への帰還に「地元の球団でプ…",
+      "link": "https://full-count.jp/2026/12/15/post2058074/",
+      "pubDate": "2026-12-15T06:03:01.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "baystars"
+      ],
+      "topics": [
+        "trade",
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/15/post2058074/"
+        }
+      ]
+    },
+    {
+      "title": "3年ぶり先発も初回降板…オリックスの“万能ドラ1右腕”が契約更改 来季再挑戦へ収穫も「エスピノーザ投手から教わった」",
+      "summary": "オリックス・バファローズは15日、山岡泰輔投手が2027年シーズンに向けて契約更改を行ったと発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306255/",
+      "pubDate": "2026-12-15T05:00:42.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "buffaloes"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306255/"
+        }
+      ]
+    },
+    {
+      "title": "「ステイ」中日、”33年目ベテランコアラ”が契約更改で現状維持 工藤新監督へ「あいさつをしっかりしたい」",
+      "summary": "中日ドラゴンズは15日、球団マスコットキャラクター「ドアラ」が契約更改を行い、来季の契約を結んだと発表した。",
+      "link": "https://www.baseballchannel.jp/npb/306218/",
+      "pubDate": "2026-12-15T03:50:18.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "dragons"
+      ],
+      "topics": [
+        "contract",
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306218/"
+        }
+      ]
+    },
+    {
+      "title": "ソフトバンク・森下暢仁の人的補償候補は？ “日本一貢献”の22歳ドラ1も対象か 今季も1軍定着ならず",
+      "summary": "広島東洋カープからフリーエージェント（FA）権を行使した森下暢仁が、福岡ソフトバンクホークスへの移籍を決断した。森下は旧所属球団での年俸順位からAランクに該当するとみられ、広島は金銭補償（旧年俸の80％）、または人的補償と金銭補償（同50％…",
+      "link": "https://www.baseballchannel.jp/npb/306204/",
+      "pubDate": "2026-12-15T03:10:11.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "hawks"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306204/"
+        }
+      ]
+    },
+    {
+      "title": "「トバさんお世話になりました」DeNA11年在籍の戸柱恭孝を囲んで…26歳右腕が公開した惜別の一枚",
+      "summary": "横浜DeNAベイスターズの宮城滝太投手が15日、自身のインスタグラムを更新し、オリックスに移籍する戸柱恭孝捕手を囲んだ集合写真を公開した。宮城は「トバさんお世話になりました」と、今季までバッテリーを組む立場だった先輩に感謝を伝えた。",
+      "link": "https://www.baseballchannel.jp/npb/306205/",
+      "pubDate": "2026-12-15T03:07:36.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "baystars"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306205/"
+        }
+      ]
+    },
+    {
+      "title": "ソフトバンク・森下暢仁の人的補償候補は？ 右のエース流出の穴埋めに…“ファーム防御率1.71“の24歳右腕",
+      "summary": "広島東洋カープからフリーエージェント（FA）権を行使した森下暢仁が、福岡ソフトバンクホークスへの移籍を決断した。森下は旧所属球団での年俸順位からAランクに該当するとみられ、広島は金銭補償（旧年俸の80％）、または人的補償と金銭補償（同50％…",
+      "link": "https://www.baseballchannel.jp/npb/306176/",
+      "pubDate": "2026-12-15T02:00:19.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "hawks"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306176/"
+        }
+      ]
+    },
+    {
+      "title": "東洋大の“96年世代”5人がずらり…広島の主砲候補が公開した同窓会の一枚「次は梅津も」",
+      "summary": "広島東洋カープの末包昇大外野手が14日、自身のインスタグラムを更新。「東洋大学96年世代 同窓会 2026」の集合写真を公開した。",
+      "link": "https://www.baseballchannel.jp/npb/306180/",
+      "pubDate": "2026-12-15T01:54:07.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "carp"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306180/"
+        }
+      ]
+    },
+    {
+      "title": "ソフトバンク・森下暢仁の人的補償候補は？ 打線強化必至の広島、2軍9発26盗塁の“ギータ2世”に注目か",
+      "summary": "広島東洋カープからフリーエージェント（FA）権を行使した森下暢仁が、福岡ソフトバンクホークスへの移籍を決断した。森下は旧所属球団での年俸順位からAランクに該当するとみられ、広島は金銭補償（旧年俸の80％）、または人的補償と金銭補償（同50％…",
+      "link": "https://www.baseballchannel.jp/npb/306173/",
+      "pubDate": "2026-12-15T01:00:56.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "hawks",
+        "carp"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306173/"
+        }
+      ]
+    },
+    {
+      "title": "夜景を背に“全員メガネ” 戦力外→巨人の26歳新コーチが公開した4ショット…小林誠司ら巨人の元同僚と笑顔",
+      "summary": "今季限りで現役を引退した湯浅大氏が14日、自身のインスタグラムを更新し、巨人の小林誠司捕手、重信慎之介氏、郡拓也捕手との集合写真を公開した。巨人でともにプレーした4人が、そろってメガネをかけ、夜景を背に肩を並べた。",
+      "link": "https://www.baseballchannel.jp/npb/306163/",
+      "pubDate": "2026-12-14T23:11:16.000Z",
+      "source": "ベースボールチャンネル（プロ野球）",
+      "sourceId": "baseballchannel-npb",
+      "teams": [
+        "giants"
+      ],
+      "topics": [
+        "trade",
+        "retirement"
+      ],
+      "sources": [
+        {
+          "name": "ベースボールチャンネル（プロ野球）",
+          "sourceId": "baseballchannel-npb",
+          "link": "https://www.baseballchannel.jp/npb/306163/"
+        }
+      ]
+    },
     {
       "title": "「何も驚かん。松井なら織田を説き伏せることが…」巨人大物OBは松井監督の織田翔希の電撃訪問をどう受け止めた？「一番成長できる時期に浪人はいかん」の懸念も(RONSPO)",
       "summary": "巨人の松井秀喜監督（52）が14日、米国から緊急帰国し、横浜高校を訪れてドラフト1位で指名した織田翔希（18）と約30分間の面談を行い、熱意を伝えた。織田はメジャー挑戦を表明していたが巨人が強行指名。",
@@ -163,11 +1030,6 @@
           "name": "BASEBALL KING",
           "sourceId": "baseballking",
           "link": "https://baseballking.jp/ns/715284/"
-        },
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/6d185910bc7b0d7046f896b24e3b437d7ff133ea?source=rss"
         }
       ]
     },
@@ -268,11 +1130,6 @@
           "name": "BASEBALL KING",
           "sourceId": "baseballking",
           "link": "https://baseballking.jp/ns/715282/"
-        },
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/7abf6b931a5ac7cf78cbfc4cb4b513060ee84928?source=rss"
         }
       ]
     },
@@ -644,7 +1501,7 @@
       ]
     },
     {
-      "title": "阪神・小島和哉の人的補償候補は？ “強肩遊撃手”が岐路 昨季89試合も今季40試合に",
+      "title": "阪神・小島和哉の人的補償候補は？ 定着目指す “強肩遊撃手”が岐路 昨季89試合から今季40試合に",
       "summary": "千葉ロッテマリーンズからフリーエージェント（FA）権を行使した小島和哉が、阪神タイガースへの移籍を決断した。小島は旧所属球団の年俸順位でBランクに該当するとみられ、ロッテは金銭補償（旧年俸の60％）、または人的補償と金銭補償（同40％）のい…",
       "link": "https://www.baseballchannel.jp/npb/306038/",
       "pubDate": "2026-12-14T10:00:26.000Z",
@@ -4047,27 +4904,6 @@
           "name": "ベースボールチャンネル（プロ野球）",
           "sourceId": "baseballchannel-npb",
           "link": "https://www.baseballchannel.jp/npb/305845/"
-        }
-      ]
-    },
-    {
-      "title": "読売ジャイアンツ（巨人） 2026年契約更改選手・未更改選手一覧",
-      "summary": "【巨人の2026年契約更改選手一覧】オフシーズンに突入したプロ野球。好成績を残し高額年俸を勝ち取る選手もいれば、成績が振るわず年俸がダウンしてしまう選手もいる。ここでは、読売ジャイアンツが発表した今季の契約更改選手の一覧をまとめている。",
-      "link": "https://www.baseballchannel.jp/npb/giants/300313/",
-      "pubDate": "2026-12-11T10:00:47.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/giants/300313/"
         }
       ]
     },
@@ -50562,1799 +51398,6 @@
           "name": "日刊スポーツ（Yahoo!ニュース経由）",
           "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/4e3f5ff27fc9237ad27bcac3a56b8d2a400ec099?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【侍J】チーム最年少、20歳の篠原響が「胴上げ投手」に 9回を締め「優勝できてうれしい」(スポニチアネックス)",
-      "summary": "◇ラグザス アジアプロ野球チャンピオンシップ2026決勝 日本5―1韓国（2026年11月15日 東京D） チーム最年少の20歳右腕・篠原響（西武）が“胴上げ投手”となった。 4点リードの9回にマウン",
-      "link": "https://news.yahoo.co.jp/articles/737762e140ed0b799adc9ff1ac397243f6752c7b?source=rss",
-      "pubDate": "2026-11-15T15:08:06.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "lions"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/737762e140ed0b799adc9ff1ac397243f6752c7b?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【侍J】西川史礁は打率・533で大会トップ 「井口監督の話を聞いて自分の打撃が伸びていくと確信」(スポニチアネックス)",
-      "summary": "◇ラグザス アジアプロ野球チャンピオンシップ2026決勝 日本5―1韓国（2026年11月15日 東京D） 4試合全て3番で出場した西川史礁が、15打数8安打の打率・533で大会の首位打者となった。",
-      "link": "https://news.yahoo.co.jp/articles/030dcd8cd7f6203c1944ca84b98d16297fbb7223?source=rss",
-      "pubDate": "2026-11-15T15:07:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/030dcd8cd7f6203c1944ca84b98d16297fbb7223?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "MVP逃し“不服顔”の正木にネット爆笑 もちろん撮影用「そんな表情すなwww」「面白すぎる」 本人は宗山を称え「相応しい」(THE ANSWER)",
-      "summary": "「ラグザス アジアプロ野球チャンピオンシップ2026」は15日、東京ドームで決勝戦が行われ、日本代表「侍ジャパン」が韓国に5-1で勝利し、大会3連覇を達成した。恐怖の1番・正木智也（ソフトバンク）が4",
-      "link": "https://news.yahoo.co.jp/articles/46f8c9799af4e3337d6c1ec24e66575fccb7af76?source=rss",
-      "pubDate": "2026-11-15T15:05:58.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/46f8c9799af4e3337d6c1ec24e66575fccb7af76?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "侍ジャパン・高橋宏斗、貫禄の“エース投” 来年プレミア、再来年ロス五輪も「任せてもらえるように」 アジアCS3連覇導く7イニング1失点 若手から中心選手に成長(中日スポーツ)",
-      "summary": "◇15日 「ラグザス アジアプロ野球チャンピオンシップ2026」 決勝 日本5―1韓国（東京ドーム）【実際の写真】MVPの看板を持つ宗山塁の隣で悔しそうな表情を見せる正木智也 日本代表「侍ジャパン」が",
-      "link": "https://news.yahoo.co.jp/articles/c6f7b8cd5e1f2ddf312af7947bd6a57ecb9205b1?source=rss",
-      "pubDate": "2026-11-15T15:02:53.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/c6f7b8cd5e1f2ddf312af7947bd6a57ecb9205b1?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【侍ジャパン】井口資仁監督「１、２番の存在は非常に大きかった」来年に向け「今回のメンバーとまた一緒に」課題は？ 会見一問一答(スポーツ報知)",
-      "summary": "◆ラグザス アジアプロ野球チャンピオンシップ２０２６ ▽決勝 日本５―１韓国（１５日・東京ドーム）【写真】テレ朝・森山みなみアナの侍ジャパンのユニ姿が可愛すぎる 侍ジャパンが韓国との決勝を制し、無傷４",
-      "link": "https://news.yahoo.co.jp/articles/d92adca72ff06335a5e7ca2bdf9cb75f612226f2?source=rss",
-      "pubDate": "2026-11-15T14:50:34.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/d92adca72ff06335a5e7ca2bdf9cb75f612226f2?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【侍ジャパン】先発・高橋宏斗ら〝２００２年生まれ世代〟の躍動で大会３連覇 井口監督「いい結果を出してくれた」(東スポWEB)",
-      "summary": "侍ジャパンは15日の「アジアプロ野球チャンピオンシップ」決勝・韓国戦（東京ドーム）に5―1で完勝し大会3連覇を達成。先発の高橋宏斗投手（24＝中日）が7回4安打1失点の力投で韓国打線を封じ込め勝利投手",
-      "link": "https://news.yahoo.co.jp/articles/8d08cd1529fbde956433d600d7496e7908fc73ae?source=rss",
-      "pubDate": "2026-11-15T14:50:25.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/8d08cd1529fbde956433d600d7496e7908fc73ae?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】韓国監督が痛感した侍ジャパンとの差「戦うことができるピッチャーの数が…」(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】「敵にしたくない」正宗コンビ 韓国が侍ジャパン相手に完敗を喫し、3大会連続で準優勝に終わった。これで国際大",
-      "link": "https://news.yahoo.co.jp/articles/49b475d8dbcd946cca61f9aaa8f3408340ef19af?source=rss",
-      "pubDate": "2026-11-15T14:46:07.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/49b475d8dbcd946cca61f9aaa8f3408340ef19af?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "「パワーヒッターが」「投手の数が少ない」伝統の日韓戦で13連敗…韓国代表監督が語る侍ジャパンの変化と自国との差【アジアCS】(西スポWEB OTTO!)",
-      "summary": "◆ラグザス アジアプロ野球チャンピオンシップ2026 日本代表5―1韓国代表（15日、東京ドーム） 3大会連続で同カードとなった決勝戦で、韓国代表の初優勝はならなかった。3大会連続の準優勝。これで野球",
-      "link": "https://news.yahoo.co.jp/articles/c23185c351ed6f2486f2cf118030d519ec60d705?source=rss",
-      "pubDate": "2026-11-15T14:43:52.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/c23185c351ed6f2486f2cf118030d519ec60d705?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "「塁がふさわしいと思います」4戦5発もMVP逃したソフトバンク正木智也が見せた野手最年長ならではの大人な対応(西スポWEB OTTO!)",
-      "summary": "◆ラグザス アジアプロ野球チャンピオンシップ2026 決勝戦 日本代表5―1韓国代表（15日、東京ドーム）■【動画】最後までエグすぎる… 正木がスタンド上段へ超特大アーチ！ 3大会連続で同カードとなっ",
-      "link": "https://news.yahoo.co.jp/articles/0ab1430eda04caeafe37cd810802305c6c9359d1?source=rss",
-      "pubDate": "2026-11-15T14:42:39.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/0ab1430eda04caeafe37cd810802305c6c9359d1?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【侍ジャパン】石田裕太郎は再びの快投！ 1回を3者凡退に抑え「先発の時よりいいボールがいっていた」(スポニチアネックス)",
-      "summary": "◇ラグザス アジアプロ野球チャンピオンシップ2026決勝 日本5―1韓国（2026年11月15日 東京D） 大会2度目の登板となった石田裕太郎（DeNA）が再び好投を披露した。 先発・高橋宏斗（中日）",
-      "link": "https://news.yahoo.co.jp/articles/1fa8b487cd7608c496305af43747b194677ed452?source=rss",
-      "pubDate": "2026-11-15T14:41:36.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "baystars",
-        "dragons"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/1fa8b487cd7608c496305af43747b194677ed452?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【侍ジャパン】４戦５発でＭＶＰ逃した正木智也「３ラン打ったときは僕かなと…」のち「塁がふさわしい」その理由も明かす…ＭＶＰは４発の宗山塁(スポーツ報知)",
-      "summary": "◆ラグザス アジアプロ野球チャンピオンシップ２０２６ ▽決勝 日本―韓国（１５日・東京ドーム）【写真】ショーパンがショートすぎ！？台湾チアの美脚ダンス 侍ジャパンの正木智也内野手が大会ＭＶＰを逃した。",
-      "link": "https://news.yahoo.co.jp/articles/e56839813542a424ad1e1f4a6aba5e6598b707a2?source=rss",
-      "pubDate": "2026-11-15T14:41:16.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/e56839813542a424ad1e1f4a6aba5e6598b707a2?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【侍J】正宗コンビ“解散”にファン悲痛「耐えられない」「次の代表で再結成を」「何かグッズを」(スポニチアネックス)",
-      "summary": "◇ラグザス アジアプロ野球チャンピオンシップ2026 決勝 日本5－1韓国（2026年11月15日 東京D） 侍ジャパンが決勝で韓国に5―1で勝利し大会3連覇。1番・正木智也（ソフトバンク）、2番・宗",
-      "link": "https://news.yahoo.co.jp/articles/388943eadf0ab91dc58ad8392dd99a5e9524d59d?source=rss",
-      "pubDate": "2026-11-15T14:41:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/388943eadf0ab91dc58ad8392dd99a5e9524d59d?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】韓国、先発の金健優が侍打線に屈す 崔監督「経験を来年以降に生かしていける」(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】西川史礁に本塁打を浴び、呆然とする金健優 韓国は先発した金健優が侍打線に屈した。5回途中KO。初回2死から",
-      "link": "https://news.yahoo.co.jp/articles/973ef7aebd5e12eccf7f35bf221bdae8b87d7e95?source=rss",
-      "pubDate": "2026-11-15T14:33:06.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/973ef7aebd5e12eccf7f35bf221bdae8b87d7e95?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】「完成度高かった」韓国監督が高橋宏斗を絶賛「苦しめられた。やっぱり良い選手」(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【イラスト】アジアPBC日程＆結果 韓国が侍ジャパン相手に完敗を喫し、3大会連続で準優勝に終わった。これで国際大会",
-      "link": "https://news.yahoo.co.jp/articles/05c4eb1009d5b6a7abbc61e84667f82116170d32?source=rss",
-      "pubDate": "2026-11-15T14:26:38.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/05c4eb1009d5b6a7abbc61e84667f82116170d32?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "正木智也、MVPは「（宗山）塁が相応しい」繰り返す 5HR＆11打点大暴れ「3ランの時は僕だと」も…OA枠で納得「最高のシーズンだった」【アジアCS】(THE ANSWER)",
-      "summary": "「ラグザス アジアプロ野球チャンピオンシップ2026」は15日、東京ドームで決勝戦が行われ、日本代表「侍ジャパン」が韓国に5-1で勝利し、大会3連覇を達成した。恐怖の1番・正木智也（ソフトバンク）が4",
-      "link": "https://news.yahoo.co.jp/articles/ffd7a36277f17f84be755e2d7da7deae42ec373e?source=rss",
-      "pubDate": "2026-11-15T14:25:36.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/ffd7a36277f17f84be755e2d7da7deae42ec373e?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "「どちらがとってもおかしくない」激しすぎるMVP争い決着…ソフトバンク正木智也と楽天宗山塁 井口資仁監督がV貢献2人を激賞(西スポWEB OTTO!)",
-      "summary": "◆ラグザス アジアプロ野球チャンピオンシップ2026 日本代表5―1韓国代表（15日、東京ドーム）■【動画】最後までエグすぎる… 正木がスタンド上段へ超特大アーチ！ 3大会連続で同カードとなった決勝戦",
-      "link": "https://news.yahoo.co.jp/articles/5bafd5d5d977f64298684b1fb1a7581d58366520?source=rss",
-      "pubDate": "2026-11-15T14:23:15.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "hawks",
-        "eagles"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/5bafd5d5d977f64298684b1fb1a7581d58366520?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】「ずっと味方でいて」“正宗コンビ”にパ・リーグファン「敵にしたくない」(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】「敵にしたくない」正宗コンビ 脅威の1、2番“正宗コンビ”が大暴れした。宗山塁内野手（23＝楽天）が4本塁",
-      "link": "https://news.yahoo.co.jp/articles/50a11d8734b75d79e96acd71a689cc4a3d7b6a86?source=rss",
-      "pubDate": "2026-11-15T14:21:59.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "eagles"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/50a11d8734b75d79e96acd71a689cc4a3d7b6a86?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "高橋宏斗、大一番でエースの投球 決勝7回1失点「小島がいい配球」 アジアプロ野球CS(産経新聞)",
-      "summary": "アジアプロ野球チャンピオンシップは15日、東京ドームで決勝が行われ、日本が韓国を5―1で下して大会3連覇を果たした。7月に就任した井口監督は1次リーグを通して4戦全勝で初陣を飾った。日本は第1回から負",
-      "link": "https://news.yahoo.co.jp/articles/282ab2b8ff3ad5cc03b2f92a594e59830271552b?source=rss",
-      "pubDate": "2026-11-15T14:19:20.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/282ab2b8ff3ad5cc03b2f92a594e59830271552b?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "侍ジャパン・井口監督「投手力、打線の力、日本らしさが存分に出た」アジアCSで3連覇、7月の就任から4カ月で初タイトル(中日スポーツ)",
-      "summary": "◇15日 「ラグザス アジアプロ野球チャンピオンシップ2026」 決勝 日本5―1韓国（東京ドーム）【実際の写真】MVPの看板を持つ宗山塁の隣で悔しそうな表情を見せる正木智也 日本代表の井口資仁監督が",
-      "link": "https://news.yahoo.co.jp/articles/0283b5b4c84017b4f27da3720a968c5f117ca3cc?source=rss",
-      "pubDate": "2026-11-15T14:18:07.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/0283b5b4c84017b4f27da3720a968c5f117ca3cc?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】井口監督が粋な計らい？MVP逃した正木智也へ賞金「3000万円ボード」手渡す(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】「3000万円のボード」を手にした正木 初陣で大会3連覇へ導いた侍ジャパン井口資仁監督（51）が、粋な計ら",
-      "link": "https://news.yahoo.co.jp/articles/9be3963787175196a5a4c58e010fea5ff76434f7?source=rss",
-      "pubDate": "2026-11-15T14:13:47.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/9be3963787175196a5a4c58e010fea5ff76434f7?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "中日ドラゴンズ、きょう（11月15日）発表された契約更改選手は…？(ベースボールチャンネル)",
-      "summary": "中日ドラゴンズは15日、契約更改を行った選手を以下のとおりで正式発表した。【一覧】中日ドラゴンズ 2026年契約更改選手",
-      "link": "https://news.yahoo.co.jp/articles/9b60631fd013c1317a198c4608d97e1f6aba6295?source=rss",
-      "pubDate": "2026-11-15T14:10:54.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/9b60631fd013c1317a198c4608d97e1f6aba6295?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "韓国は3大会連続で準優勝 全て日本に敗れ指揮官「パワーヒッターが多くなってきた」(スポニチアネックス)",
-      "summary": "◇ラグザス アジアプロ野球チャンピオンシップ2026 決勝 韓国1―5日本（2026年11月15日 東京D） 韓国は日本に力負けし、3大会連続で決勝で日本に敗れての準優勝に終わった。予選リーグで5―9",
-      "link": "https://news.yahoo.co.jp/articles/3c473eb2cd2fbcf5b4eb03fd2ba1a2d1e01fdf3e?source=rss",
-      "pubDate": "2026-11-15T14:10:06.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/3c473eb2cd2fbcf5b4eb03fd2ba1a2d1e01fdf3e?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "「また日本に負けた…」韓国代表が屈辱の13連敗＆３大会連続準Vの悪夢 母国メディアも嘆き「圧倒的な格差」(THE DIGEST)",
-      "summary": "またしても日本が壁となった。 野球韓国代表は11月15日、東京ドームで開催された「ラグザス アジアプロ野球チャンピオンシップ2026」の決勝で日本代表「侍ジャパン」と対戦し、１対５で敗戦。大会３連覇を",
-      "link": "https://news.yahoo.co.jp/articles/aace2a3a54d6a61f8152ace76e1b64193d144bf9?source=rss",
-      "pubDate": "2026-11-15T14:09:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/aace2a3a54d6a61f8152ace76e1b64193d144bf9?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "正木が宗山が…若き「侍」が長打力発揮 27年のプレミア12へ光明 アジアプロ野球CS(産経新聞)",
-      "summary": "アジアプロ野球チャンピオンシップは15日、東京ドームで決勝が行われ、日本が韓国を5―1で下して大会3連覇を果たした。7月に就任した井口監督は1次リーグを通して4戦全勝で初陣を飾った。日本は第1回から負",
-      "link": "https://news.yahoo.co.jp/articles/27981510234da765712e4e42c0f03823739e5702?source=rss",
-      "pubDate": "2026-11-15T14:06:26.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/27981510234da765712e4e42c0f03823739e5702?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "前代未聞？ 4戦5発でMVP逃す 超ハイレベルな〝正宗〟対決は楽天・宗山塁に軍配 ソフトバンク・正木智也は無念(西スポWEB OTTO!)",
-      "summary": "◆ラグザス アジアプロ野球チャンピオンシップ2026 決勝戦 日本代表5―1韓国代表（15日、東京ドーム）■【動画】最後までエグすぎる… 正木がスタンド上段へ超特大アーチ！ 3大会連続で同カードとなっ",
-      "link": "https://news.yahoo.co.jp/articles/42cb28049d4ebb752261c09177e6a2c4a0abe474?source=rss",
-      "pubDate": "2026-11-15T14:06:24.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "eagles",
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/42cb28049d4ebb752261c09177e6a2c4a0abe474?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】MVP逃した正木智也は目が点に…井口監督の次に3度胴上げ 5本塁打で貢献度大も栄冠は打率で上回った宗山塁に(中日スポーツ)",
-      "summary": "◇15日 「ラグザス アジアプロ野球チャンピオンシップ2026」 決勝 日本5―1韓国（東京ドーム）【実際の写真】MVPの看板を持つ宗山塁の隣で悔しそうな表情を見せる正木智也 野球日本代表「侍ジャパン",
-      "link": "https://news.yahoo.co.jp/articles/82423922fc13bfba02fdb6a93743b29bf863e9d4?source=rss",
-      "pubDate": "2026-11-15T14:05:33.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/82423922fc13bfba02fdb6a93743b29bf863e9d4?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "井口ジャパン最大の収穫 解決した「ネクスト源田」問題 宗山塁、４発ＭＶＰで正遊撃手に定着へ(スポーツ報知)",
-      "summary": "◆ラグザス アジアプロ野球チャンピオンシップ２０２６ ▽決勝 日本５―１韓国（１５日・東京ドーム）【写真】ショーパンがショートすぎ！？台湾チアの美脚ダンス 侍ジャパンが韓国に勝ち、３大会連続でアジアの",
-      "link": "https://news.yahoo.co.jp/articles/c4e3a415c7eb1d6f90648e4e037cd825e851ed54?source=rss",
-      "pubDate": "2026-11-15T14:01:17.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/c4e3a415c7eb1d6f90648e4e037cd825e851ed54?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】「どっちもMVP」“正宗コンビ”熾烈な争い MVPは４本塁打11打点の宗山塁(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【イラスト】宗山の今大会成績 侍ジャパン宗山塁内野手（23＝楽天）がMVPを獲得した。 この日は1点リードの3回1",
-      "link": "https://news.yahoo.co.jp/articles/d556ad010554db24a5404b386614cef0feca5515?source=rss",
-      "pubDate": "2026-11-15T13:59:18.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "eagles"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/d556ad010554db24a5404b386614cef0feca5515?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】宗山塁がMVPに ４試合で打率５割２分６厘、４本塁打、11打点(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【イラスト】宗山の今大会成績 侍ジャパン宗山塁内野手（23＝楽天）が大会MVPに輝いた。 初戦から14日のオースト",
-      "link": "https://news.yahoo.co.jp/articles/167ced78e9ebd06276246a9ba6b46063b15b17e5?source=rss",
-      "pubDate": "2026-11-15T13:57:53.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "eagles"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/167ced78e9ebd06276246a9ba6b46063b15b17e5?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【データ】アジアCS３連覇の侍ジャパン、韓国戦は17年から１分けを挟み通算13連勝(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】胴上げされる井口監督 侍ジャパンが4戦全勝で、3大会連続優勝を決めた。2本のアーチが飛び出すなど韓国に快勝",
-      "link": "https://news.yahoo.co.jp/articles/76ffe659d41401ca0ac10eb18309c4648ece5a34?source=rss",
-      "pubDate": "2026-11-15T13:56:04.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/76ffe659d41401ca0ac10eb18309c4648ece5a34?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】エース高橋宏斗が“投のヒーロー”お立ち台「自分の出せる力をすべて」／一問一答(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】三振に抑え吠える高橋宏斗 井口新監督の率いる日本代表がアジア3連覇を達成した。 先発した侍のエース高橋宏斗",
-      "link": "https://news.yahoo.co.jp/articles/c314bb1c4a6f478228fcb7a807c0a6aa62c1971d?source=rss",
-      "pubDate": "2026-11-15T13:49:50.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/c314bb1c4a6f478228fcb7a807c0a6aa62c1971d?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】高橋宏斗「これ以上ないぐらいの破壊力」強力打線に感謝、７回１失点／一問一答(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】小島大河と笑顔でタッチを交わす高橋宏斗 侍ジャパン高橋宏斗投手（24＝中日）が7回4安打1失点7奪三振の快",
-      "link": "https://news.yahoo.co.jp/articles/6db85c1264fbed43671182e2dfbea4de6be76c3d?source=rss",
-      "pubDate": "2026-11-15T13:48:23.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/6db85c1264fbed43671182e2dfbea4de6be76c3d?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】４戦連発の正木智也、OPSは驚異の2.247 MVPは打率.526の宗山塁(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【イラスト】正木の今大会成績 驚異のOPS2.247で侍ジャパンの切り込み隊長となった正木智也内野手（27＝ソフト",
-      "link": "https://news.yahoo.co.jp/articles/892b2d74a4441df344f1497681fec240cde85cfa?source=rss",
-      "pubDate": "2026-11-15T13:47:17.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/892b2d74a4441df344f1497681fec240cde85cfa?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "侍ジャパン・宗山塁がMVP獲得 打率.526、4本塁打、11打点の大暴れで賞金300万円ゲット！",
-      "summary": "「ラグザス アジアプロ野球チャンピオンシップ2026決勝戦」○ 侍ジャパン 5 － 1 韓国 ●＜11月15日・東京ドーム＞ 侍ジャパンの宗山塁内野手（楽天＝23）が「ラグザス アジアプロ野球チャンピオンシップ2026 […]",
-      "link": "https://baseballking.jp/ns/712557/",
-      "pubDate": "2026-11-15T13:47:06.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [
-        "eagles"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/712557/"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】井口監督「持ち味、それ以上のものが出せた」「みんな活躍してくれた」／一問一答(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】胴上げされる井口監督 侍ジャパンが4戦全勝で、3大会連続優勝を決めた。2本のアーチが飛び出すなど韓国に快勝",
-      "link": "https://news.yahoo.co.jp/articles/0b20e468f9fb4b6e068f19252de86ed5d12f317f?source=rss",
-      "pubDate": "2026-11-15T13:36:00.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/0b20e468f9fb4b6e068f19252de86ed5d12f317f?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】３連覇に井口監督「まとまりのあるチーム。プレミアで必ずオリンピック出場権を」(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】胴上げされる井口監督 侍ジャパンが4戦全勝で、3大会連続優勝を決めた。2本のアーチが飛び出すなど韓国に快勝",
-      "link": "https://news.yahoo.co.jp/articles/7e4ffc756e7e47ca523fa570745a4c795aa73e7b?source=rss",
-      "pubDate": "2026-11-15T13:34:19.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/7e4ffc756e7e47ca523fa570745a4c795aa73e7b?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】４連勝で大会３連覇！井口監督が３度、宙を舞う “正宗コンビ”も歓喜の胴上げ(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本－韓国＞◇決勝◇15日◇東京ドーム【写真】胴上げされる“正宗コンビ”の宗山塁 侍ジャパンが4戦全勝で、3大会連続優勝を決めた。2本のアーチが飛び出すなど",
-      "link": "https://news.yahoo.co.jp/articles/57dcdf5b474d426bf88a37745a1428f74d088d58?source=rss",
-      "pubDate": "2026-11-15T13:33:22.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/57dcdf5b474d426bf88a37745a1428f74d088d58?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【データ】侍ジャパン４戦で12本塁打 アジアPBCでの1大会のチーム最多記録を大きく更新(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【イラスト】アジアPBC日程＆結果 侍ジャパンが4戦全勝で、3大会連続優勝を決めた。2本のアーチが飛び出すなど韓国",
-      "link": "https://news.yahoo.co.jp/articles/a1b574c65d55dc46f1a0ca0bf9703ab09b1dbeff?source=rss",
-      "pubDate": "2026-11-15T13:32:48.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/a1b574c65d55dc46f1a0ca0bf9703ab09b1dbeff?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】篠原響、１回無失点で大会締めた！最年少20歳が歓喜の中心 胴上げ投手(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】胴上げ投手となった篠原響 侍ジャパン篠原響投手（20＝西武）が胴上げ投手となった。4点リードの9回にマウン",
-      "link": "https://news.yahoo.co.jp/articles/f02d425eb8cea49e5735b9aaa7271fc2e7057a56?source=rss",
-      "pubDate": "2026-11-15T13:29:01.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "lions"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/f02d425eb8cea49e5735b9aaa7271fc2e7057a56?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【データ】侍ジャパン正木智也、４試合連続＆５本塁打はプロ参加主な国際大会では史上初＆最多(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本－韓国＞◇決勝◇15日◇東京ドーム【写真】本塁打を放ち、ポーズを決める正木智也 侍ジャパン正木智也内野手（27＝ソフトバンク）が5回、今大会5本目となる",
-      "link": "https://news.yahoo.co.jp/articles/48bc876f199afe8ac19dff96e09db93bfe70bbfc?source=rss",
-      "pubDate": "2026-11-15T13:26:46.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/48bc876f199afe8ac19dff96e09db93bfe70bbfc?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】宗山塁、全４試合でマルチ安打、打点マーク 打率５割超え 2番打者の役割果たす(日刊スポーツ)",
-      "summary": "侍ジャパン宗山塁内野手（23＝楽天）が全4試合でマルチ安打、打点をマークした。 3回1死三塁。フルカウントから外角低めのチェンジアップを捉え、左中間への適時二塁打となった。「三塁ランナーが庄子選手だっ",
-      "link": "https://news.yahoo.co.jp/articles/4713c51ab132899339e4b29675732f1a41bd9b14?source=rss",
-      "pubDate": "2026-11-15T13:25:05.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "eagles"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/4713c51ab132899339e4b29675732f1a41bd9b14?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】篠原響が“胴上げ投手”に！ 甲斐野央の登場曲「勇気100％」でマウンドへ(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】甲斐野央の登場曲『勇気100％』でマウンドへ 侍ジャパン篠原響投手（20＝西武）が9回を無失点に抑えて“胴",
-      "link": "https://news.yahoo.co.jp/articles/b8a51bc02feed4e60b641fb057708fac3c0d9600?source=rss",
-      "pubDate": "2026-11-15T13:23:25.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "lions"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/b8a51bc02feed4e60b641fb057708fac3c0d9600?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】高橋宏斗が決勝で快投「小島選手にいい配球で引っ張ってもらった」７回１失点7K(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】高橋宏斗好投で井口監督と笑顔で握手 侍ジャパンの先発、高橋宏斗投手（24＝中日）が7回4安打1失点7奪三振",
-      "link": "https://news.yahoo.co.jp/articles/25a3671d9c64f212ef3c94bbf9cf1de0e18052a9?source=rss",
-      "pubDate": "2026-11-15T13:22:17.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/25a3671d9c64f212ef3c94bbf9cf1de0e18052a9?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】韓国、侍ジャパンに完敗で日本戦13連敗…またも日本に勝てず３大会連続準優勝(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】国歌斉唱に臨む韓国チアら 韓国が侍ジャパン相手に完敗を喫し、3大会連続で準優勝に終わった。これで国際大会で",
-      "link": "https://news.yahoo.co.jp/articles/300b53c01d457acca26a95ac84a0aa83d439c9f0?source=rss",
-      "pubDate": "2026-11-15T13:12:59.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/300b53c01d457acca26a95ac84a0aa83d439c9f0?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "井口ジャパン、4戦全勝で大会3連覇達成 西川先制弾＆正木4戦連発の3ラン、髙橋7回1失点の好投！",
-      "summary": "「ラグザス アジアプロ野球チャンピオンシップ2026決勝戦」○ 侍ジャパン 5 － 1 韓国 ●＜11月15日・東京ドーム＞ 野球日本代表・侍ジャパンは15日、「アジアプロ野球チャンピオンシップ決勝戦」で韓国代表を5－ […]",
-      "link": "https://baseballking.jp/ns/712553/",
-      "pubDate": "2026-11-15T13:11:07.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/712553/"
-        }
-      ]
-    },
-    {
-      "title": "【西本聖】五輪やWBCの準備のはずが…ルールが中途半端 オフの大会こそ慣れるためのルールに(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】ピッチコムは導入されたが… 正直に言うと、勝って当たり前といった大会。優勝したからといって特にうれしいわけ",
-      "link": "https://news.yahoo.co.jp/articles/46d9fde7b21b193d48dda8c27daf237d19478189?source=rss",
-      "pubDate": "2026-11-15T13:10:19.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/46d9fde7b21b193d48dda8c27daf237d19478189?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】井口ジャパンが初陣で３連覇！正木智也４戦５発など12本塁打35得点(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本5－1韓国＞◇決勝◇15日◇東京ドーム【写真】本塁打を放ち、ポーズを決める正木智也 侍ジャパンが4戦全勝で、3大会連続優勝を決めた。2本のアーチが飛び出",
-      "link": "https://news.yahoo.co.jp/articles/a83fb8e50c3e1d09770781de2e646655f90c2bba?source=rss",
-      "pubDate": "2026-11-15T13:09:49.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/a83fb8e50c3e1d09770781de2e646655f90c2bba?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】さすが侍のエース！高橋宏斗が決勝の大一番で7回4安打1失点、7奪三振の快投劇(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本－韓国＞◇決勝◇15日◇東京ドーム【写真】左前適時打を浴び悔しがる高橋宏斗 侍ジャパンの先発・高橋宏斗投手（24＝中日）が、7回を被安打4で1失点にまと",
-      "link": "https://news.yahoo.co.jp/articles/915df911b3fba76fcfea42bd3db0e2bacb033116?source=rss",
-      "pubDate": "2026-11-15T12:45:49.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/915df911b3fba76fcfea42bd3db0e2bacb033116?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】槙原寛己氏「お互い意識してるなって」MVP争う“正宗コンビ”に「いい関係性」(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本－韓国＞◇決勝◇15日◇東京ドーム【写真】本塁打を放ち、宗山塁に笑顔で迎えられる正木智也 侍ジャパン正木智也内野手（27＝ソフトバンク）が4試合連続とな",
-      "link": "https://news.yahoo.co.jp/articles/f798e5a804c60273017b52d885ac8e7d197612a9?source=rss",
-      "pubDate": "2026-11-15T12:42:06.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/f798e5a804c60273017b52d885ac8e7d197612a9?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】内川聖一氏「あの姿は非常にかっこいい」４戦連発＆豪快３ラン正木智也にほれぼれ(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本－韓国＞◇決勝◇15日◇東京ドーム【写真】「あの姿は非常にかっこいい」 侍ジャパン正木智也内野手（27＝ソフトバンク）が4試合連続となる大会5本目のアー",
-      "link": "https://news.yahoo.co.jp/articles/fc9b0c4e2bf47d58bd90e01a099cd02604aee94c?source=rss",
-      "pubDate": "2026-11-15T12:38:54.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/fc9b0c4e2bf47d58bd90e01a099cd02604aee94c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】正木智也４試合連続弾に虎ファンの彼氏も歓喜！里崎智也氏がカップル応援秘話紹介(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本－韓国＞◇決勝◇19日◇東京ドーム【写真】阪神ファンも衝撃の４戦連発！ 4試合連続のアーチをかけた侍ジャパン正木智也内野手（27＝ソフトバンク）の本塁打",
-      "link": "https://news.yahoo.co.jp/articles/dd1b2f9580ad5a190b6a82b113425ad180d63ccf?source=rss",
-      "pubDate": "2026-11-15T12:38:03.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "tigers",
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/dd1b2f9580ad5a190b6a82b113425ad180d63ccf?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】MVPは正木か宗山か？“正宗コンビ”の大暴れにSNSで議論沸騰「俺の中で…」(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本－韓国＞◇決勝◇15日◇東京ドーム【写真】本塁打を放ち、宗山塁に笑顔で迎えられる正木智也 “正宗コンビ”が止まらない。侍ジャパン正木智也内野手（27＝ソ",
-      "link": "https://news.yahoo.co.jp/articles/7fac7f9b31cbef834c4efee5490e4dffe76f4a11?source=rss",
-      "pubDate": "2026-11-15T12:22:19.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/7fac7f9b31cbef834c4efee5490e4dffe76f4a11?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "レイエスに驚きの出来高付帯「信じられないよ」 思わず上機嫌…4年最大63億円規模と報道",
-      "summary": "日本ハムのフランミル・レイエス外野手が、契約に盛り込まれた本塁打の出来高について明かした。母国ドミニカ共和国の放送局「Abriendo Sports」がレイエスのインタビュー映像を投稿。4年最大63億円規模の契約を報じられた助っ人は、自ら口…",
-      "link": "https://full-count.jp/2026/11/15/post2045477/",
-      "pubDate": "2026-11-15T10:02:21.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "fighters"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045477/"
-        }
-      ]
-    },
-    {
-      "title": "鷹が新ユニ発表を“予告” ホーム＆ビジターともに変更へ…SNSでカウントダウン",
-      "summary": "ソフトバンクは15日、公式SNSで新ユニホーム発表までのカウントダウンを開始した。今回は王貞治元監督の写真を添え、「このレガシーを、次の姿へ」と綴った。",
-      "link": "https://full-count.jp/2026/11/15/post2045471/",
-      "pubDate": "2026-11-15T09:30:39.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045471/"
-        }
-      ]
-    },
-    {
-      "title": "「エグ…え？エグ」 楽天の救世主へ、逸材ドラ2の“無双脚”に衝撃「3秒ジャストレベル」",
-      "summary": "楽天のドラフト2位指名、明大・岡田啓吾内野手が14日、「明治神宮外苑創建百年記念奉納試合」に「1番・二塁」で先発出場。プロのヤクルト相手に右前打を放ち、1安打1盗塁を記録した。「エグ……え？ エグ……」「速すぎないか」とファンが仰天したのは…",
-      "link": "https://full-count.jp/2026/11/15/post2045438/",
-      "pubDate": "2026-11-15T08:01:06.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "eagles"
-      ],
-      "topics": [
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045438/"
-        }
-      ]
-    },
-    {
-      "title": "【福島民友C】楽天・村林一輝選手がプレゼンター務める「とても貴重な経験になりました」(サンケイスポーツ)",
-      "summary": "15日の福島11R・福島民友カップの表彰式でプロ野球、東北楽天ゴールデンイーグルスの村林一輝選手がプレゼンターを務めた。村林選手は「福島民友カップのプレゼンターを務めさせていただき、大変光栄でした。初",
-      "link": "https://news.yahoo.co.jp/articles/41b7682a10328a68ac8e50477b961902e46c463d?source=rss",
-      "pubDate": "2026-11-15T07:53:25.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "eagles"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/41b7682a10328a68ac8e50477b961902e46c463d?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "平田良介さん、中日・根尾昂の「覚醒」に期待、工藤新監督の直接指導、語った言葉に「めちゃくちゃ良いことを言っている」(中日スポーツ)",
-      "summary": "中日で外野手として活躍し、今季まで中日の外野守備走塁コーチを務めていた平田良介さん（38）が15日、東海地方で放送されているCBCテレビのドラゴンズ応援番組「サンデードラゴンズ」にスタジオ生出演。工藤",
-      "link": "https://news.yahoo.co.jp/articles/ad2bb4b9c85790bc5b49af88b09fb56d1365c33d?source=rss",
-      "pubDate": "2026-11-15T07:50:52.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/ad2bb4b9c85790bc5b49af88b09fb56d1365c33d?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "オリックス、今オフに戦力外通告を受けた選手（5）まさかの育成落ちになる！？バファローズの“超有望株”だが(ベースボールチャンネル)",
-      "summary": "競争の激しいプロ野球の世界では、毎年多くの選手が戦力外通告を受ける。特に2026年オフには一軍実績のある選手をはじめ、有望株と期待されていた選手など、驚きの非情宣告があった。ここでは、今オフに戦力外通",
-      "link": "https://news.yahoo.co.jp/articles/dd1be635c9431ef84b3477c2563c8474f0c15b19?source=rss",
-      "pubDate": "2026-11-15T07:50:02.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "buffaloes"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/dd1be635c9431ef84b3477c2563c8474f0c15b19?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【日本ハム】柴田獅子から菰田陽生へドラ１二刀流の金言「どういうイメージでモデルを決めればなんとなく見えてくる」(スポーツ報知)",
-      "summary": "日本ハムの柴田獅子（れお）投手（２０）が１５日、山梨学院からドラフト１位で指名された菰田陽生投手（１７）へ二刀流としての金言を送った。１３日に仮契約を終えた１７歳へ「トライアンドエラーしかない。性格も",
-      "link": "https://news.yahoo.co.jp/articles/929321382aaf829d60cc09848c89805944c25ca6?source=rss",
-      "pubDate": "2026-11-15T07:49:57.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "fighters"
-      ],
-      "topics": [
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/929321382aaf829d60cc09848c89805944c25ca6?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "ロッテ、秋季キャンプ打ち上げ サブロー監督「充実した時間を過ごせた」",
-      "summary": "ロッテは15日、都城秋季キャンプを打ち上げた。 10月30日から始まった秋季キャンプは5勤1休のハードなキャンプとなり、野手陣は個別練習が終わった後も、パイの実ドームで小川龍成、井上広大、松川虎生、寺地隆成、櫻井ユウ […]",
-      "link": "https://baseballking.jp/ns/712540/",
-      "pubDate": "2026-11-15T07:48:34.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [
-        "marines"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/712540/"
-        }
-      ]
-    },
-    {
-      "title": "ソフトバンク・王貞治球団会長 松井新監督のもとでプレーする巨人の選手は「幸せ。意気に感じて」(スポニチアネックス)",
-      "summary": "公益財団法人「球心会」のイベント「BEYOND OH！ PLAY KIDS 第9回北信野球の日in長野」が15日、長野市のビッグハットで開催された。 野球に初めて触れる子どもらを対象に行う体験型イベン",
-      "link": "https://news.yahoo.co.jp/articles/fbb5821c07eff28b445346769f0a0ec2d2bb5a50?source=rss",
-      "pubDate": "2026-11-15T07:41:22.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "hawks",
-        "giants"
-      ],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/fbb5821c07eff28b445346769f0a0ec2d2bb5a50?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "東京Dで台湾チアが「無理やり体を触られた」 男性の行動に物議…現地続々報道「非常に危険」(Full-Count)",
-      "summary": "東京ドームで行われている「ラグザス アジアプロ野球チャンピオンシップ2026」の最中に、チャイニーズ・タイペイ代表を応援するチアが“嫌がらせ行為”を受けたとして物議を醸している。男性がチアに無理やり握",
-      "link": "https://news.yahoo.co.jp/articles/a833bf313dd105d7cdd0b32c8119317d7cee201c?source=rss",
-      "pubDate": "2026-11-15T07:36:49.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/a833bf313dd105d7cdd0b32c8119317d7cee201c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "ソフトボール、トヨタが4連覇 女子JDリーグ・プレーオフ(共同通信)",
-      "summary": "ソフトボール女子のニトリJDリーグ・プレーオフ最終日は15日、東京都稲城市のジャイアンツタウンスタジアムで決勝が行われ、トヨタ（レギュラーシーズン西地区2位）が戸田中央（東地区1位）を8―1で下し、4",
-      "link": "https://news.yahoo.co.jp/articles/2a35be50051828f2460769080c18c856c4756dc4?source=rss",
-      "pubDate": "2026-11-15T07:35:23.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "giants"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/2a35be50051828f2460769080c18c856c4756dc4?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "中日、4位指名の鈴木悠悟と仮契約「荒木さん、井端さんのような二遊間のプレーヤーになりたい」契約金3500万円、年俸540万円(中日スポーツ)",
-      "summary": "中日がドラフト4位で指名した岐阜・中京高の鈴木悠悟内野手（18）が15日、名古屋市内で入団交渉し、契約金3500万円、年俸540万円で仮契約した（金額は推定）。 堀中スカウト部長、永野チーフスカウト、",
-      "link": "https://news.yahoo.co.jp/articles/8f45d81c406e657c472218cc490d313a2f03e50e?source=rss",
-      "pubDate": "2026-11-15T07:33:20.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [
-        "contract",
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/8f45d81c406e657c472218cc490d313a2f03e50e?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "ロッテ、育成2位・佐々木十央真と契約「支配下登録に向けてアピールしていきたい」",
-      "summary": "ロッテは15日、育成ドラフト2位・佐々木十央真（花巻東高）の会見を花巻市内のホテルで行ったと発表した。支度金300万円、年俸260万円（いずれも推定）。 佐々木は球団を通じて「小さいころから憧れていたプロ野球選手にな […]",
-      "link": "https://baseballking.jp/ns/712536/",
-      "pubDate": "2026-11-15T07:28:09.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [
-        "marines"
-      ],
-      "topics": [
-        "roster",
-        "contract",
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/712536/"
-        }
-      ]
-    },
-    {
-      "title": "難病乗り越え再起へ…ソフトバンク退団の“23歳元ドラ5右腕”がトライアウト挑戦",
-      "summary": "11月17日にバンテリンドーム ナゴヤで行われる「エイブル トライアウト2026」に、今季限りで福岡ソフトバンクホークスを退団した田上奏大投手が参加する。日本プロ野球選手会が9日に発表した参加者に名を連ねた。",
-      "link": "https://www.baseballchannel.jp/npb/301711/",
-      "pubDate": "2026-11-15T07:00:08.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/301711/"
-        }
-      ]
-    },
-    {
-      "title": "【DeNA】中村紀洋氏「あいにくの雨で…」巨人OBとの試合が中止「数多くのファンの皆様が」(日刊スポーツ)",
-      "summary": "近鉄、オリックス、DeNA、中日、楽天などでプレーした中村紀洋氏（53）が15日、自身のXを更新し、参加予定だった巨人OBとDeNAのOBとのOB戦が雨天中止になったことを報告した。【写真】DeNAの",
-      "link": "https://news.yahoo.co.jp/articles/ff9370bf4acbc1e350c8cb842309d8533e90ea14?source=rss",
-      "pubDate": "2026-11-15T06:56:21.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "baystars"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/ff9370bf4acbc1e350c8cb842309d8533e90ea14?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】台湾、４位終戦に悔しさ「予想していた結果ではなかった」国際経験不足を課題に(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：オーストラリア6－4台湾＞◇3位決定戦◇15日◇東京ドーム【写真】会場を盛り上げる台湾のチアリーダー 台湾はオーストラリアに敗れ、今大会を4位で終えた。1次",
-      "link": "https://news.yahoo.co.jp/articles/838a0b4a780a746a6d652f6a2336bea5d0185472?source=rss",
-      "pubDate": "2026-11-15T06:28:48.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/838a0b4a780a746a6d652f6a2336bea5d0185472?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【DeNA】「まるで同窓会状態」前監督三浦大輔氏「雨男のせいで…」OB戦雨天中止で自虐(日刊スポーツ)",
-      "summary": "DeNA前監督の三浦大輔氏（52）が15日、自身のインスタグラムを更新し、参加予定だった巨人OBとDeNAのOBとのOB戦が雨天中止だったことを発表した。【写真】「まるで同窓会状態」 OB戦は、静岡・",
-      "link": "https://news.yahoo.co.jp/articles/d508725d2cc2cb2a5efeadeeed48b7d884e861d0?source=rss",
-      "pubDate": "2026-11-15T06:22:56.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "baystars"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/d508725d2cc2cb2a5efeadeeed48b7d884e861d0?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】オーストラリアが台湾下し３位、ニルソン監督「いいプレーと攻撃」５回一挙６点逆転(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：台湾4－6オーストラリア＞◇3位決定戦◇15日◇東京ドーム【写真】スタンドで応援するオーストラリアのコアラ 「ラグザス アジアプロ野球チャンピオンシップ20",
-      "link": "https://news.yahoo.co.jp/articles/3e8a487f375fe92d7ad0555c2fea5d04b1e6fb34?source=rss",
-      "pubDate": "2026-11-15T05:50:55.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/3e8a487f375fe92d7ad0555c2fea5d04b1e6fb34?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】台湾、3位決定戦でオーストラリアに逆転負け ５回の６失点響き４位に終わる(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：オーストラリア6－4台湾＞◇3位決定戦◇15日◇東京ドーム【写真】台湾対オーストラリア 会場を盛り上げる台湾のチアリーダー 台湾はオーストラリアに敗れ、今大",
-      "link": "https://news.yahoo.co.jp/articles/a3f106e5a21fe89a30a659e94a0ef23dfcb1c14c?source=rss",
-      "pubDate": "2026-11-15T05:44:56.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/a3f106e5a21fe89a30a659e94a0ef23dfcb1c14c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】オーストラリアが5回に一挙6点で逆転勝ちし３位 K・ホールが最後を締める(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：台湾4－6オーストラリア＞◇3位決定戦◇15日◇東京ドーム【写真】台湾対オーストラリア 5回裏途中から登板し力投するオーストラリア4番手のマイルズ オースト",
-      "link": "https://news.yahoo.co.jp/articles/9e06cf1810c1a86d89dd5f054b1b6cd17103b040?source=rss",
-      "pubDate": "2026-11-15T05:40:23.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/9e06cf1810c1a86d89dd5f054b1b6cd17103b040?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "工藤監督の横で焦る根尾「あ、違っ…」 優しい言葉で指導も…即座に気付いた右腕の“癖”",
-      "summary": "ナゴヤ球場で行われている中日の秋季キャンプ。就任した工藤公康監督は熱心に選手たちとコミュニケーションを図り、一緒に練習にも励んでいる。中でも目をかけているのが、2018年ドラフト1位の根尾昂投手。厳しい言葉でも話題を呼ぶ指揮官だが、“花丸”…",
-      "link": "https://full-count.jp/2026/11/15/post2045332/",
-      "pubDate": "2026-11-15T03:57:41.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045332/"
-        }
-      ]
-    },
-    {
-      "title": "宗山塁が自らに課す“課題”「全然足りない」 侍J正遊撃手へ…追う坂本勇人＆源田壮亮の背中",
-      "summary": "楽天・宗山塁が自らに課す“課題”。「まだ全然足りない」。追う坂本勇人と源田壮亮の背中。侍Jの正遊撃手獲りへ、求める“要素”とは。",
-      "link": "https://full-count.jp/2026/11/15/post2045304/",
-      "pubDate": "2026-11-15T03:02:22.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "eagles"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045304/"
-        }
-      ]
-    },
-    {
-      "title": "日曜午前、知らされた開催中止「静岡来ちゃいました」 幻の豪華OB戦に落胆「残念（涙）」",
-      "summary": "15日にしずてつスタジアム草薙（静岡市）で開催予定だった「読売ジャイアンツOB vs 横浜DeNAベイスターズOB」が雨天中止となった。日曜朝の発表に「お天気のことだからしゃーないけど残念涙」「中止か、残念（涙）」と、楽しみにしていたファン…",
-      "link": "https://full-count.jp/2026/11/15/post2045280/",
-      "pubDate": "2026-11-15T02:57:06.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "giants",
-        "baystars"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045280/"
-        }
-      ]
-    },
-    {
-      "title": "日本ハム、新入団選手歓迎イベントをエスコンで開催 入場無料",
-      "summary": "日本ハムは、2026年ドラフト会議で指名した新入団選手の歓迎イベントを、11月29日にエスコンフィールドHOKKAIDOで開催する。 イベントには新入団選手が出席し、ファンの前で現在の心境や来季への意気込みなどを語る […]",
-      "link": "https://baseballking.jp/ns/712527/",
-      "pubDate": "2026-11-15T01:38:00.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [
-        "fighters"
-      ],
-      "topics": [
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/712527/"
-        }
-      ]
-    },
-    {
-      "title": "国際大会で異質の“レトロソング”「僕、好きなんです」 侍J・高太一が披露した驚きの世界観…「カープでも使おうかな」",
-      "summary": "広島・高太一が侍ジャパン初登板で勝利投手に。披露した驚きの世界観。「カープでも使おうかな」。異質の“レトロソング”で登場したワケ。",
-      "link": "https://full-count.jp/2026/11/15/post2045238/",
-      "pubDate": "2026-11-15T01:32:15.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "carp"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045238/"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】３位決定戦は台湾対オーストラリア ともに１勝２敗から大会最終戦へ／スタメン(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：台湾－オーストラリア＞◇3位決定戦◇13日◇東京ドーム【イラスト】アジアPBC日程＆結果 大会最終日を迎えた「ラグザス アジアプロ野球チャンピオンシップ20",
-      "link": "https://news.yahoo.co.jp/articles/d7d4ef8868ad9fe28952d19eb39c22a48d26f4c4?source=rss",
-      "pubDate": "2026-11-15T01:18:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/d7d4ef8868ad9fe28952d19eb39c22a48d26f4c4?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "工藤監督ゆえに「一番大変」…江川卓氏の持論「厳しくなる」、最下位中日の“カギ”",
-      "summary": "巨人の元エースで野球解説者の江川卓氏が14日までに自身のYouTubeチャンネル「江川卓のたかされ」を更新。ソフトバンク時代に7年間で5度の日本一に輝き、中日の新監督に就任した工藤公康氏の手腕やチーム再建の行方について言及し、「一番大変にな…",
-      "link": "https://full-count.jp/2026/11/15/post2045262/",
-      "pubDate": "2026-11-15T01:16:09.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045262/"
-        }
-      ]
-    },
-    {
-      "title": "アジアチャンピオンシップ決勝戦の相手は韓国に決定 上原氏が注目する見どころは？",
-      "summary": "「ラグザス アジアプロ野球チャンピオンシップ2026」に出場している侍ジャパンは、3戦全勝で決勝進出を決めた。15日に放送された『サンデーモーニング』に出演した上原浩治氏は、同日に行われる決勝の注目ポイントを挙げた。 […]",
-      "link": "https://baseballking.jp/ns/712522/",
-      "pubDate": "2026-11-15T01:14:24.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/712522/"
-        }
-      ]
-    },
-    {
-      "title": "アジアチャンピオンシップ決勝戦の相手は韓国に決定 上原氏が注目する見どころは？(ベースボールキング)",
-      "summary": "「ラグザス アジアプロ野球チャンピオンシップ2026」に出場している侍ジャパンは、3戦全勝で決勝進出を決めた。15日に放送された『サンデーモーニング』に出演した上原浩治氏は、同日に行われる決勝の注目ポ",
-      "link": "https://news.yahoo.co.jp/articles/da5947dc44fde5a3431169b559f0f956c2dd7700?source=rss",
-      "pubDate": "2026-11-15T01:14:24.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/da5947dc44fde5a3431169b559f0f956c2dd7700?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "「戦力外」ではなかったが…自ら退団を選んだ大物（3）広島の主砲が一軍出場ゼロ…減俸提示で退団へ(ベースボールチャンネル)",
-      "summary": "今年もさまざまなドラマが巻き起こったドラフト会議。新たに多くの選手がプロの世界に足を踏み入れた一方、戦力外通告を受けて退団した選手もいた。また、過去には戦力外通告を受けていないものの、自ら自由契約を選",
-      "link": "https://news.yahoo.co.jp/articles/55f0793c988152b7a5478e043f207107d6d3a8b2?source=rss",
-      "pubDate": "2026-11-15T01:02:11.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "carp"
-      ],
-      "topics": [
-        "trade",
-        "contract",
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/55f0793c988152b7a5478e043f207107d6d3a8b2?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "韓国23歳大砲、高橋宏斗と意外な縁「見たことがあるんです」 決勝で激突「どんなに良い投手でも…」(THE ANSWER)",
-      "summary": "「ラグザス アジアプロ野球チャンピオンシップ2026」は15日に決勝を行う。予選リーグを3連勝で駆け抜けた日本の相手は、連敗スタートから、最後に台湾を6-4で下して這い上がってきた韓国に決まった。台湾",
-      "link": "https://news.yahoo.co.jp/articles/ca62e8ddceaa004b786a3bb9054ab09d43b7e5a0?source=rss",
-      "pubDate": "2026-11-15T01:00:30.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/ca62e8ddceaa004b786a3bb9054ab09d43b7e5a0?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "侍ジャパン、正木智也が3戦連発の大暴れ！ 松田氏が語った今季ブレイクの要因は？",
-      "summary": "侍ジャパンは「ラグザス アジアプロ野球チャンピオンシップ2026」オーストラリアに対する第3戦に16―1でコールド勝ち。一番打者を担うソフトバンクの正木智也は全3試合でHRを放ち、4本目をマークした。 15日の『サン […]",
-      "link": "https://baseballking.jp/ns/712514/",
-      "pubDate": "2026-11-15T01:00:27.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/712514/"
-        }
-      ]
-    },
-    {
-      "title": "豪華メンバー集結予定も…巨人-DeNAのOB戦が雨天中止 高橋由伸氏や三浦大輔氏ら",
-      "summary": "15日にしずてつスタジアム草薙（静岡市）で開催予定だった「読売ジャイアンツOB vs 横浜DeNAベイスターズOB」戦が雨天中止となった。主催者が発表している。原辰徳氏や高橋由伸氏、三浦大輔氏や谷繁元信氏ら超豪華メンバーが揃うはずだったが、…",
-      "link": "https://full-count.jp/2026/11/15/post2045253/",
-      "pubDate": "2026-11-15T00:52:09.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "giants",
-        "baystars"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045253/"
-        }
-      ]
-    },
-    {
-      "title": "ルーキーイヤーは50試合登板も…広島戦力外の“パワー系右腕”がトライアウトへ",
-      "summary": "11月17日にバンテリンドーム ナゴヤで行われる「エイブル トライアウト2026」に、今季限りで広島東洋カープを退団した松本竜也投手が参加する。日本プロ野球選手会が9日に発表した参加者に名を連ねた。",
-      "link": "https://www.baseballchannel.jp/npb/301701/",
-      "pubDate": "2026-11-15T00:00:23.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "carp"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/301701/"
-        }
-      ]
-    },
-    {
-      "title": "【阪神】貴重な“腕試し”藤川監督「茨木、早川、富田。この辺り…」投手がフリー打撃に登板(日刊スポーツ)",
-      "summary": "阪神は15日、高知・安芸秋季キャンプの最終クール2日目を迎えた。 前日14日は野手のフリー打撃で若手が打撃投手を務めた。実際のマウンドよりも前方からストレートのみを投げ込んだ。【写真】後ろで藤川監督が",
-      "link": "https://news.yahoo.co.jp/articles/89cd2ed8a0463d6e127901fedfc14b466eff599c?source=rss",
-      "pubDate": "2026-11-15T00:00:03.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/89cd2ed8a0463d6e127901fedfc14b466eff599c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】驚きのパワー！正木智也が特大弾「スゴイバッター」他国からも一目置かれる存在に(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本16－1オーストラリア＞◇1次リーグ◇14日◇東京ドーム【写真】打った瞬間確信の超特大弾！ “正宗コンビ”の攻撃力は高く、打球は鋭い。侍ジャパンの1番正",
-      "link": "https://news.yahoo.co.jp/articles/31c1e0c3c5dfa8e07dc9929f7003e3911e210de5?source=rss",
-      "pubDate": "2026-11-15T00:00:02.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/31c1e0c3c5dfa8e07dc9929f7003e3911e210de5?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【アジアCS】侍ジャパン「正宗」コンビで３戦４発ずつ 正木智也、宗山塁MVP争いもバチバチ？(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本16－1オーストラリア＞◇1次リーグ◇14日◇東京ドーム【写真】ヒーローインタビューを前に2人で記念写真に納まる宗山と正木 “正宗コンビ”の攻撃力は高く",
-      "link": "https://news.yahoo.co.jp/articles/3f0f8e0aa30cf4351f3bc69c77077493c8e8042f?source=rss",
-      "pubDate": "2026-11-15T00:00:02.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/3f0f8e0aa30cf4351f3bc69c77077493c8e8042f?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【とっておきメモ】侍ジャパン宗山塁 鹿児島・徳之島で磨いた長打力 島の子どもに弾道届けた(日刊スポーツ)",
-      "summary": "＜アジアプロ野球チャンピオンシップ2026：日本16－1オーストラリア＞◇1次リーグ◇14日◇東京ドーム【写真】日の丸を背負って大暴れの宗山塁 “正宗コンビ”の攻撃力は高く、打球は鋭い。侍ジャパンの1",
-      "link": "https://news.yahoo.co.jp/articles/1828cd20c2b765b01071e934c719278ccf09d97c?source=rss",
-      "pubDate": "2026-11-15T00:00:01.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/1828cd20c2b765b01071e934c719278ccf09d97c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【阪神】いざトリプル獲得へ…FA戦線は最大限の誠意見せる「焦らずしっかり丁寧に」嶌村本部長(日刊スポーツ)",
-      "summary": "阪神嶌村聡球団本部長（59）が、今オフのFA戦略について「誠意」を強調した。前日14日に取材対応。【イラスト】FA宣言選手と獲得調査球団の相関図 オリックス中川圭太内野手（30）、中日上林誠知外野手（",
-      "link": "https://news.yahoo.co.jp/articles/7de4c63896378af1d58021b4c21c36ede01ea64b?source=rss",
-      "pubDate": "2026-11-14T23:00:01.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/7de4c63896378af1d58021b4c21c36ede01ea64b?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "レイエスの超大型契約から考える、全ホームゲーム「エスコン」の意義【えのきどいちろうのファイターズチャンネル#288】",
-      "summary": "報道によれば、球団はレイエスとNPB史上最高年俸4年63億円の超大型契約を締結したという。来年の公式戦の日程を見るとホーム試合の開催地はエスコンフィールドのみ。この地に多くの観客を呼び集め、収益をしっかり確保することが安定的な経営につながり…",
-      "link": "https://www.baseballchannel.jp/npb/301087/",
-      "pubDate": "2026-11-14T22:30:40.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "fighters"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/301087/"
-        }
-      ]
-    },
-    {
-      "title": "工藤監督の横で…中日・根尾の「体が大きくなってる」 熱烈指導→“パンパン”ユニに期待感",
-      "summary": "中日の秋季キャンプがナゴヤ球場で行われている。就任した工藤公康監督のもとで選手たちが日々鍛錬に励むなか、熱烈な指導を受けているのが根尾昂投手だ。ファンは“変化”を実感しているようだ。",
-      "link": "https://full-count.jp/2026/11/15/post2044904/",
-      "pubDate": "2026-11-14T22:25:00.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2044904/"
-        }
-      ]
-    },
-    {
-      "title": "石川雅規氏が挙げた嬉しかった勝利はいつの試合？",
-      "summary": "9日にフジテレビONEで放送された『プロ野球ニュース2026』に今季限りで現役引退した石川雅規氏が出演し、現役時代に嬉しかったことについて言及した。 石川氏は「たくさんあるんですけど」と話した上で、「初勝利もそうです […]",
-      "link": "https://baseballking.jp/ns/712477/",
-      "pubDate": "2026-11-14T22:20:00.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [],
-      "topics": [
-        "retirement"
-      ],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/712477/"
-        }
-      ]
-    },
-    {
-      "title": "人的補償の廃止は「大変良かった」 巨人大物OBは大賛成…選手の心情“代弁”「ついに」",
-      "summary": "巨人の元エースで野球解説者の江川卓氏が14日までに自身のYouTubeチャンネル「江川卓のたかされ」を更新。フリーエージェント（FA）制度の見直しに伴い、長年議論の対象となってきた「人的補償」が撤廃され、来年からドラフト指名権の譲渡や金銭補…",
-      "link": "https://full-count.jp/2026/11/15/post2045171/",
-      "pubDate": "2026-11-14T22:15:00.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "trade",
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045171/"
-        }
-      ]
-    },
-    {
-      "title": "外食中に知った戦力外「自宅だったら耐えられなかった」 育成でも続けたい現役「え、今更!?」",
-      "summary": "ほろ酔い気分が、吹き飛ぶ。都内の飲食店。食事を終えたころ、ふとスマホに目を落とすと、球団関係者からの連絡が入っていた。折り返すと「明日、スーツで来てください」。すぐに察知した。「噂の戦力外通告はこれか、と」。今季までロッテでプレーした石垣雅…",
-      "link": "https://full-count.jp/2026/11/15/post2045076/",
-      "pubDate": "2026-11-14T21:55:00.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "marines"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/15/post2045076/"
         }
       ]
     }
