@@ -1,7 +1,616 @@
 {
-  "generatedAt": "2026-12-26T18:30:18.212Z",
-  "count": 2333,
+  "generatedAt": "2026-12-26T22:15:21.066Z",
+  "count": 2336,
   "items": [
+    {
+      "title": "ヤクルト・奥川、自身初の規定投球回に到達 谷繁氏「すごく大きないい1年に」",
+      "summary": "16日にフジテレビONEで放送された『プロ野球ニュース2026 年末大反省会SP』に出演した谷繁元信氏が、ヤクルト・奥川恭伸について言及した。 谷繁氏は「やっとですね。規定投球回数を一つクリアしてくれた。ヤクルトにと […]",
+      "link": "https://baseballking.jp/ns/748836/",
+      "pubDate": "2026-12-26T22:10:00.000Z",
+      "source": "BASEBALL KING",
+      "sourceId": "baseballking",
+      "teams": [
+        "swallows"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "BASEBALL KING",
+          "sourceId": "baseballking",
+          "link": "https://baseballking.jp/ns/748836/"
+        },
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/d28c6cfa9788fb57b408c1a887eab2710cd9d5cc?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "「21世紀最強」は？ 巨人、今世紀を代表する助っ人戦士【6】最速162キロの衝撃…移籍1年目41セーブ(ベースボールチャンネル)",
+      "summary": "2026年シーズン、読売ジャイアンツのライデル・マルティネスは42セーブを挙げ、3年連続となる最多セーブのタイトルを獲得。外国人投手として初となるNPB通算250セーブも達成した。過去にも巨人では、投",
+      "link": "https://news.yahoo.co.jp/articles/c38ab68dc3b3cf2118147ff51ba31c4d7db1fccd?source=rss",
+      "pubDate": "2026-12-26T22:00:16.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "giants"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/c38ab68dc3b3cf2118147ff51ba31c4d7db1fccd?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【日本ハム】メジャーの舞台で挑戦し続ける大海投手の姿もきっとかっこいいんだろうな／谷本安美(日刊スポーツ)",
+      "summary": "＜＃lovefighters＞ 日本ハム大ファンのつばきファクトリー谷本安美、元ファイターズガール工藤彩音、タレント花咲楓香が週替わりでコラムに登場します。 ◇ ◇ ◇ 北海道日本ハムファイターズから",
+      "link": "https://news.yahoo.co.jp/articles/c320cdf8caa1adaa31930a71f61023d712d204de?source=rss",
+      "pubDate": "2026-12-26T22:00:02.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "fighters"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/c320cdf8caa1adaa31930a71f61023d712d204de?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【データで見るメジャー編】35本塁打村上、33本塁打岡本 １年目でバレル率が平均を大きく上回る(日刊スポーツ)",
+      "summary": "＜2026シーズン：メジャー日本人編＞ プロ野球の快記録や珍しい記録からシーズンを振り返る「データで見る2026ペナント」。プロ野球を球団別に連載、続いて日本人大リーガーの計13回。最終回は日本人大リ",
+      "link": "https://news.yahoo.co.jp/articles/b8d85c0e8f1b6130cc16dc30cbd28bf25d13e9d2?source=rss",
+      "pubDate": "2026-12-26T22:00:02.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/b8d85c0e8f1b6130cc16dc30cbd28bf25d13e9d2?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【西武】育成４年目迎える金子功児は人気女優似の色男 台湾で逆転サヨナラ満弾放ち支配下へ勢い(日刊スポーツ)",
+      "summary": "いつか獅子の“顔”に。西武の金子功児内野手（23）が育成契約4年目となる来季、チャンスが巡ってきた。内野ユーティリティーで打力もある山村が、現役ドラフトで阪神に移籍。「山村さんの数字を超えていけるよう",
+      "link": "https://news.yahoo.co.jp/articles/5dbd6a6f57692eb9fde8c493d45237999f5cd9fe?source=rss",
+      "pubDate": "2026-12-26T22:00:01.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "lions"
+      ],
+      "topics": [
+        "trade",
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/5dbd6a6f57692eb9fde8c493d45237999f5cd9fe?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【ソフトバンク】「年末行くから楽しみ」 福岡空港のランプバスがホークス仕様！ 新ユニ姿の選手たちが登場し「お出迎えしてくれるみたいでわくわく」(スポーティングニュース日本版)",
+      "summary": "福岡ソフトバンクホークスの選手たちがデザインされた特別仕様のランプバスが福岡空港で運行されている。【画像】「お出迎えしてくれるみたいでわくわく」 新ユニ姿のホークス選手たちが登場した福岡空港のランプバ",
+      "link": "https://news.yahoo.co.jp/articles/6c2242f607ffaa027462882e1041299b3417f75a?source=rss",
+      "pubDate": "2026-12-26T21:38:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "hawks"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/6c2242f607ffaa027462882e1041299b3417f75a?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "織田翔希の舞台裏「これが後の伝説の動画に」 密着取材に…反響続々「ワクワクする」",
+      "summary": "巨人のドラフト1位・織田翔希投手（横浜高）が“初登場”した動画に注目が集まっている。球団公式YouTubeチャンネルが23日に「ドラフト1位 織田翔希投手！サプライズ入団会見＆施設見学」を公開。反響の大きさを物語るように、26日正午時点で1…",
+      "link": "https://full-count.jp/2026/12/27/post2064502/",
+      "pubDate": "2026-12-26T21:10:00.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "giants",
+        "baystars"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/27/post2064502/"
+        }
+      ]
+    },
+    {
+      "title": "【ヤクルト】池山監督「当然今シーズンの頑張りを踏まえて」来季も野手陣の競争促す(日刊スポーツ)",
+      "summary": "ヤクルト池山隆寛監督（61）は来季も野手陣の競争をうながす。レギュラー白紙で始まった今季は岩田が盗塁王、これまでの正遊撃手だった長岡が多くの試合で遊撃スタメン、増田は規定打席に到達し打率リーグ2位。【",
+      "link": "https://news.yahoo.co.jp/articles/c4e2d383587675974ac8f0c1d9869f05fae866f8?source=rss",
+      "pubDate": "2026-12-26T21:00:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "swallows"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/c4e2d383587675974ac8f0c1d9869f05fae866f8?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "監督が直談判「巨人軍に下さい」 西武からは引き留め…アマ名将を迷わせた“三つ巴”",
+      "summary": "ドラフトで名前すら挙がらなかった高校生を、プロのレギュラーに育てて送り出す。プリンスホテルの石山建一氏の手腕を、じっと見ていた人物がいた。巨人の長嶋茂雄監督だ。1994年にチームを日本一に導いた指揮官は、自らプリンスホテルの本社に足を運び「…",
+      "link": "https://full-count.jp/2026/12/27/post2064481/",
+      "pubDate": "2026-12-26T20:30:00.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "giants",
+        "lions"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/27/post2064481/"
+        }
+      ]
+    },
+    {
+      "title": "東京６大学進路 マスコミ業界は不人気？ NHKが「上位10社」から陥落(日刊スポーツ)",
+      "summary": "神宮を沸かせた、東京6大学リーグに所属する4年生の進路がほぼ出そろった。秋のリーグ戦を制した明大からは、阪神1位の榊原七斗外野手（4年＝報徳学園）ら4人がドラフト指名を受け、NPBに進む。また、NTT",
+      "link": "https://news.yahoo.co.jp/articles/d121484f750ba2af6f6e1dd24b8938e56bd9dd7d?source=rss",
+      "pubDate": "2026-12-26T20:10:03.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/d121484f750ba2af6f6e1dd24b8938e56bd9dd7d?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "東京６大学進路 大手総合コンサルティング会社「ベイカレント」に人気集中(日刊スポーツ)",
+      "summary": "神宮を沸かせた、東京6大学リーグに所属する4年生の進路がほぼ出そろった。秋のリーグ戦を制した明大からは、阪神1位の榊原七斗外野手（4年＝報徳学園）ら4人がドラフト指名を受け、NPBに進む。また、NTT",
+      "link": "https://news.yahoo.co.jp/articles/cf3d0af82f968d3ef6bce2cf14a463b16fe614cb?source=rss",
+      "pubDate": "2026-12-26T20:10:03.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/cf3d0af82f968d3ef6bce2cf14a463b16fe614cb?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "東京６大学進路「非公表」就職先との兼ね合いで３割近くに増加 東大で目立つ「東京大学学生」(日刊スポーツ)",
+      "summary": "神宮を沸かせた、東京6大学リーグに所属する4年生の進路がほぼ出そろった。秋のリーグ戦を制した明大からは、阪神1位の榊原七斗外野手（4年＝報徳学園）ら4人がドラフト指名を受け、NPBに進む。また、NTT",
+      "link": "https://news.yahoo.co.jp/articles/f51db098fab13e6efaca86e35067f806014d505d?source=rss",
+      "pubDate": "2026-12-26T20:10:03.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/f51db098fab13e6efaca86e35067f806014d505d?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "東京６大学進路 06～26年度の上位10社の内訳 １位野村証券、飛躍したのはキーエンス(日刊スポーツ)",
+      "summary": "神宮を沸かせた、東京6大学リーグに所属する4年生の進路がほぼ出そろった。秋のリーグ戦を制した明大からは、阪神1位の榊原七斗外野手（4年＝報徳学園）ら4人がドラフト指名を受け、NPBに進む。また、NTT",
+      "link": "https://news.yahoo.co.jp/articles/3362a0c5470ad795cab0acde3260025aa5c8aad0?source=rss",
+      "pubDate": "2026-12-26T20:10:02.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/3362a0c5470ad795cab0acde3260025aa5c8aad0?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "古巣相手に2HR…相手ベンチに「嫌味」の手振り あとで知った名将の怒り「どういうこと」",
+      "summary": "豪打復活だった。愛称“デカ”のスラッガー・高橋智氏はプロ15年目の1999年からヤクルトの一員となって、開幕早々に打棒を大爆発させた。いきなり5試合連続打点で、その間、サヨナラアーチを含む5本塁打、12打点、打率.632のすさまじさ。オープ…",
+      "link": "https://full-count.jp/2026/12/27/post2064467/",
+      "pubDate": "2026-12-26T20:10:00.000Z",
+      "source": "Full-Count（プロ野球）",
+      "sourceId": "full-count-npb",
+      "teams": [
+        "swallows"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Full-Count（プロ野球）",
+          "sourceId": "full-count-npb",
+          "link": "https://full-count.jp/2026/12/27/post2064467/"
+        }
+      ]
+    },
+    {
+      "title": "【オリックス】トミー・ジョン手術からリハビリ中の山下舜平大 年末年始に後厄の厄払い計画中(日刊スポーツ)",
+      "summary": "オリックス山下舜平大投手（24）が26日、後厄の来季へ向け、年末年始に厄払いを行う計画を明かした。「やりたいっすね。こっち（関西）でやって、帰りたいんですけどね。なんか探してるんですけど。まだ考え中で",
+      "link": "https://news.yahoo.co.jp/articles/ec8f5bd5a2491f2b43cb0f7091b1226458983c5d?source=rss",
+      "pubDate": "2026-12-26T20:10:00.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "buffaloes"
+      ],
+      "topics": [
+        "injury"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/ec8f5bd5a2491f2b43cb0f7091b1226458983c5d?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】ドラ６越川海翔は「何とか懐に入る」コミュ力も武器 愛犬と愛猫の仲を心配する捕手気質(日刊スポーツ)",
+      "summary": "阪神ドラフト6位の越川海翔捕手（24＝東京ガス）は「コミュ力」も武器にする。26日、大阪府吹田市の母校関大で自主トレを公開。大学の後輩でもある育成ドラフト1位・山下健信投手（23＝四国IL徳島）ととも",
+      "link": "https://news.yahoo.co.jp/articles/22c50fc37d4ccef2f56e24b6c85e1358c6497684?source=rss",
+      "pubDate": "2026-12-26T20:01:02.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/22c50fc37d4ccef2f56e24b6c85e1358c6497684?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】立石正広がレギュラー奪取でヤクルト山野先輩と初対戦誓う「来年は対戦してみたい」(日刊スポーツ)",
+      "summary": "レギュラー奪取で母校のスターになる！阪神立石正広内野手（23）が26日、母校・高川学園（山口）の野球教室に参加した。小学生約200人に打撃などを指導。ロングティーのデモンストレーションではバックスクリ",
+      "link": "https://news.yahoo.co.jp/articles/7c918784343be2361554553807ba8fa8ba966ab2?source=rss",
+      "pubDate": "2026-12-26T20:01:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/7c918784343be2361554553807ba8fa8ba966ab2?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】高橋遥人、可愛いだけじゃダメですか？ 亜大の後輩、頓宮裕真とトークショー(日刊スポーツ)",
+      "summary": "阪神高橋遥人投手（31）が26日、オリックス頓宮裕真捕手（30）と大阪市内で行われたトークショー「亜細亜魂」で共演し、亜大の1学年後輩の元女房役にさんざん突っ込みを入れられた。【写真】カワイイだけじゃ",
+      "link": "https://news.yahoo.co.jp/articles/356a5bdec90f20425532360e2c43559051c1ce9a?source=rss",
+      "pubDate": "2026-12-26T20:00:05.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/356a5bdec90f20425532360e2c43559051c1ce9a?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】亜大の絆だ 高橋遥人がオリックス頓宮裕真の復活後押し 日本シリーズで対戦熱望(日刊スポーツ)",
+      "summary": "阪神高橋遥人投手（31）が26日、難手術からの復帰を目指す亜大の後輩、オリックス頓宮裕真捕手（30）にエールを送った。大阪市内で行われたトークショー「亜細亜魂」で共演。プロ野球で復活の前例がないと言わ",
+      "link": "https://news.yahoo.co.jp/articles/4c3eee5128fca0e9dc8fc9b264224d9bdfad62d6?source=rss",
+      "pubDate": "2026-12-26T20:00:05.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers",
+        "buffaloes"
+      ],
+      "topics": [
+        "injury"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/4c3eee5128fca0e9dc8fc9b264224d9bdfad62d6?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】高橋遥人「もうちょっと迫りたいな」才木に負けられない、奪三振増をファンに約束(日刊スポーツ)",
+      "summary": "阪神高橋遥人投手（31）が26日、大阪市内で難手術からの復帰を目指す亜大の後輩、オリックス頓宮裕真捕手（30）とトークショー「亜細亜魂」で共演した。【写真】ギャルピースする阪神高橋遥人とオリックス頓宮",
+      "link": "https://news.yahoo.co.jp/articles/56c54cfc9a1c59b72bd9e1f18a3bc49085613fcb?source=rss",
+      "pubDate": "2026-12-26T20:00:02.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [
+        "injury"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/56c54cfc9a1c59b72bd9e1f18a3bc49085613fcb?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【DeNA】東克樹がドラ１左腕に背中で「エース哲学」授ける 投手王国構築の旗頭へ(日刊スポーツ)",
+      "summary": "DeNAの東克樹投手（31）は、ドラフト1位ルーキー星野世那投手（22＝大商大）に背中で「エース哲学」を授ける。【写真】ドラフト1位指名され笑顔の東克樹 球団は今年のドラフト会議で自身以来、9年ぶりに",
+      "link": "https://news.yahoo.co.jp/articles/a755d04e2ce632d882917819e2c22ad50cce0454?source=rss",
+      "pubDate": "2026-12-26T20:00:02.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "baystars"
+      ],
+      "topics": [
+        "draft"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/a755d04e2ce632d882917819e2c22ad50cce0454?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【中日】工藤監督、ソフトバンク時代はガム禁止も…選手の身だしなみや振る舞いに口挟まない考え(日刊スポーツ)",
+      "summary": "中日工藤公康監督（63）が、選手の身だしなみや振る舞いについて、口を挟まない考えを示した。ソフトバンク監督に就任した15年には、春季キャンプ前の全体ミーティングで試合中のガムやつば吐き、消極的な発言を",
+      "link": "https://news.yahoo.co.jp/articles/5b93935c205d94707075d99cdb899325483c59bb?source=rss",
+      "pubDate": "2026-12-26T20:00:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "dragons"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/5b93935c205d94707075d99cdb899325483c59bb?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【西武】注目の来季１番打者は助っ人カナリオが最有力 西口監督は打率、本塁打の理想値にも言及(日刊スポーツ)",
+      "summary": "西武の来季1番打者の最有力候補がアレクサンダー・カナリオ外野手（26）であることが明らかになった。26日までに、西口文也監督（54）が報道陣の取材に「もうちょっと前に飛ばす確率が上がってくれたら、いや",
+      "link": "https://news.yahoo.co.jp/articles/502f2555b2f184c6f456b200fe0cf6ddfe088ee4?source=rss",
+      "pubDate": "2026-12-26T20:00:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "lions"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/502f2555b2f184c6f456b200fe0cf6ddfe088ee4?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【ロッテ】優勝経験者の新外国人パダックが日本一へ導く「しっかり身体作りに取り組んでいます」(日刊スポーツ)",
+      "summary": "優勝経験者が今度は日本一へ導く。ロッテ新外国人のクリス・パダック投手（30＝韓国サムスン）は「優勝に貢献できるよう、全力を尽くします。現在はアメリカで新たなチャレンジに向けてしっかりと身体作りに取り組",
+      "link": "https://news.yahoo.co.jp/articles/fd47a06dadea28d8aec98fd795a04a6de3be640d?source=rss",
+      "pubDate": "2026-12-26T20:00:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "marines"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/fd47a06dadea28d8aec98fd795a04a6de3be640d?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【巨人】坂本勇人のユニホームを持っていた勝又琉偉 憧れ先輩との対面へ「まずあいさつしか…」(日刊スポーツ)",
+      "summary": "ロッテを戦力外となり、育成で新加入した巨人勝又琉偉内野手（22）が坂本勇人内野手（38）との対面を心待ちにした。【写真】勝又琉偉が憧れる先輩 中学時代までは巨人ファンで、坂本のユニホームも持っていたと",
+      "link": "https://news.yahoo.co.jp/articles/d261296ddc6c121b8a970c602855c2129608496a?source=rss",
+      "pubDate": "2026-12-26T20:00:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "giants"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/d261296ddc6c121b8a970c602855c2129608496a?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【楽天】吉井監督、残留決定のマッカスカーや右腕ウレーニャの躍動期待「伸びしろがたくさん」(日刊スポーツ)",
+      "summary": "楽天吉井理人監督（61）が助っ人外国人の来季への期待を語った。 チームでは今季加入のカーソン・マッカスカー外野手（28）が新主砲として活躍。序盤こそ2度の登録抹消を経験するなど順応に時間を要したが、5",
+      "link": "https://news.yahoo.co.jp/articles/afcbb111e625df9bdcdab5678cbda5a8500264d9?source=rss",
+      "pubDate": "2026-12-26T20:00:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "eagles"
+      ],
+      "topics": [
+        "roster"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/afcbb111e625df9bdcdab5678cbda5a8500264d9?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【楽天】ゴールデンエンジェルスのMEIとNANAMIが来季への思い「チアとして一流の役割を」(日刊スポーツ)",
+      "summary": "楽天ゴールデンイーグルス公式チアリーダー「東北ゴールデンエンジェルス」が27年シーズンもチームの奮闘をもり立てる。5日に来季メンバーの最終オーディションが行われ、現役最長5期連続で選ばれたMEIと、2",
+      "link": "https://news.yahoo.co.jp/articles/6e0a2f792bf400852ac0f088a8ea267dfc397b31?source=rss",
+      "pubDate": "2026-12-26T19:55:05.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "eagles"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/6e0a2f792bf400852ac0f088a8ea267dfc397b31?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【ヤクルト】全選手が契約更改終了 年俸ランキング 増減率ランキング／一覧(日刊スポーツ)",
+      "summary": "ヤクルトは、24日に全選手の契約更改を終えた。 年俸ランキング、増減率トップ5は以下の通り。（金額は推定）【イラスト】ヤクルト野手陣の来季年俸一覧 【年俸】 1位 山田哲人 5億円 2位 中村悠平 1",
+      "link": "https://news.yahoo.co.jp/articles/8b94656cf5e3473ce3a083f4dc8e8a7296a022ec?source=rss",
+      "pubDate": "2026-12-26T19:55:02.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "swallows"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/8b94656cf5e3473ce3a083f4dc8e8a7296a022ec?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【日本ハム】柳川大晟の“こだわらないこだわり” スパイクも家電も“お任せ”で球団新40Sへ(日刊スポーツ)",
+      "summary": "日本ハム柳川大晟投手（23）が“こだわらないこだわり”で目標に掲げる球団新記録の40セーブを狙う。【写真】「自分だけっす」27年モデルのスパイク エスコンフィールドでの自主トレでは、来季用のハイゴール",
+      "link": "https://news.yahoo.co.jp/articles/5b88eef898e1f9c37d8fcba23b19f075e66c0ede?source=rss",
+      "pubDate": "2026-12-26T19:55:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "fighters"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/5b88eef898e1f9c37d8fcba23b19f075e66c0ede?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【日本ハム】大渕隆CBOの愛情たっぷり新入団選手紹介 育成１位は真摯な姿にほれた／後編(日刊スポーツ)",
+      "summary": "日本ハム新人選手特集後編です。11月29日に本拠地エスコンフィールドで開催された「2026年新入団選手ウェルカムイベント」では、毎年恒例となっている大渕隆CBO補佐兼スカウト部長（56）による、愛情た",
+      "link": "https://news.yahoo.co.jp/articles/14571da662ecd69d0461ab8d782010b95911e18d?source=rss",
+      "pubDate": "2026-12-26T19:55:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "fighters"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/14571da662ecd69d0461ab8d782010b95911e18d?source=rss"
+        }
+      ]
+    },
     {
       "title": "元広島・宇草孔基が引退決断…今季はチェコでプレー「素晴らしい経験と最高の仲間に出会えたことは一生の宝物」ＳＮＳで明かす １９年ドラ２→２５年オフに戦力外(スポーツ報知)",
       "summary": "元広島の宇草孔基外野手が２６日、自身のＳＮＳで今季限りで現役引退を決断したと明かした。２５年オフに広島を戦力外となり、今年はチェコ野球リーグ「エクストラリーガ」の「コトラーシュカ・プラハ」でプレーして",
@@ -47199,551 +47808,6 @@
           "name": "ベースボールチャンネル（プロ野球）",
           "sourceId": "baseballchannel-npb",
           "link": "https://www.baseballchannel.jp/npb/303518/"
-        }
-      ]
-    },
-    {
-      "title": "他球団移籍？それとも残留？ 今オフのFA去就予想（1）西武・髙橋の最終決断は…？",
-      "summary": "オフシーズンに突入している2026年のプロ野球。ストーブリーグ期間に大きな注目を集めるのが、フリーエージェント（FA）戦線だ。特に今オフは、10人もの選手がFA権を行使。FA市場の活発化が有力視されている。ここでは、今オフにFA宣言したパ・…",
-      "link": "https://www.baseballchannel.jp/npb/302006/",
-      "pubDate": "2026-11-26T21:30:19.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "lions"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/302006/"
-        }
-      ]
-    },
-    {
-      "title": "齊藤明雄氏「計算できるピッチャー」と広島・東浜を評価",
-      "summary": "23日にフジテレビONEで放送された『プロ野球ニュース2026』に出演した齊藤明雄氏が、ソフトバンクから広島に無償トレードで移籍した東浜巨について言及した。 齊藤氏は「今シーズンあまり登板がなかったので、ゲームで投げ […]",
-      "link": "https://baseballking.jp/ns/713786/",
-      "pubDate": "2026-11-26T21:20:00.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [
-        "carp",
-        "hawks"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/713786/"
-        }
-      ]
-    },
-    {
-      "title": "チームによっては主力級！？ ヤクルト、2026年の現役ドラフト注目選手6人",
-      "summary": "日本野球機構（NPB）は、12月9日に2026年度の現役ドラフトを開催する。同制度は各球団2人以上の対象選手を選出し、他球団から必ず1人以上指名する。移籍の活性化により、出場機会に恵まれていない選手の新天地での飛躍が期待される。ここでは、今…",
-      "link": "https://www.baseballchannel.jp/npb/303498/",
-      "pubDate": "2026-11-26T21:15:43.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "swallows"
-      ],
-      "topics": [
-        "trade",
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/303498/"
-        }
-      ]
-    },
-    {
-      "title": "巨人・船迫、見事な火消しぶり 齊藤明雄氏「来シーズンも期待できる」",
-      "summary": "23日にフジテレビONEで放送された『プロ野球ニュース2026』に出演した齊藤明雄氏と佐伯貴弘氏が、巨人・船迫大雅について言及した。 齊藤氏は「防御率が2.29ですから素晴らしい成績をあげた。来シーズンも期待できるピ […]",
-      "link": "https://baseballking.jp/ns/713784/",
-      "pubDate": "2026-11-26T21:10:00.000Z",
-      "source": "BASEBALL KING",
-      "sourceId": "baseballking",
-      "teams": [
-        "giants"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "BASEBALL KING",
-          "sourceId": "baseballking",
-          "link": "https://baseballking.jp/ns/713784/"
-        }
-      ]
-    },
-    {
-      "title": "【巨人】西舘勇陽「すごく意識している」勝ち星より優先する「指標」 大卒４年目の来季をブレイクイヤーにするために(スポーツ報知)",
-      "summary": "巨人・西舘勇陽投手（２４）が２６日、初の規定投球回到達から「タイトル」奪取までの未来図を描いた。大卒４年目の来季をブレイクイヤーにすべく、自己最多の今季５７イニングから大幅増となる１４３イニング超えを",
-      "link": "https://news.yahoo.co.jp/articles/eac83ba596ac5e41960d3c022ca55c1d65e57822?source=rss",
-      "pubDate": "2026-11-26T20:30:06.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "giants"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/eac83ba596ac5e41960d3c022ca55c1d65e57822?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "「50歳の投球じゃない」常識を覆す“超低空” ファン絶句…柔軟性が「人間国宝モノ」",
-      "summary": "かつてロッテや日本代表の主力として活躍し、“ミスターサブマリン”の異名を取った渡辺俊介氏が、11月23日に行われた球団イベントの特別試合「Marines Special Game 2026」に登板。現役時代と寸分違わぬアンダースローを披露し…",
-      "link": "https://full-count.jp/2026/11/27/post2050652/",
-      "pubDate": "2026-11-26T20:30:00.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [
-        "marines"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/27/post2050652/"
-        }
-      ]
-    },
-    {
-      "title": "DeNAにFA移籍オリックス・宗「気合と根性で突き進む」来季両リーグ受賞目指す(スポニチアネックス)",
-      "summary": "◇三井ゴールデン・グラブ賞表彰式 オリックスからDeNAにFA移籍する宗は、パの三塁手部門で3年ぶり4度目の受賞に「もう獲れないと思っていたんでうれしい」と喜びを口にした。 来季からリーグが変わり、新",
-      "link": "https://news.yahoo.co.jp/articles/295e904038927a3c8cb39ed84b49a4b72cafa23c?source=rss",
-      "pubDate": "2026-11-26T20:30:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "baystars",
-        "buffaloes"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/295e904038927a3c8cb39ed84b49a4b72cafa23c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "巨人・松井監督 55回目GG賞表彰式でビデオメッセージ「受賞できたことは誇り」(スポニチアネックス)",
-      "summary": "◇三井ゴールデン・グラブ賞表彰式 巨人・松井監督がビデオメッセージを寄せた。 55回目を迎えた同賞にちなみ、現役時代に背番号55だった松井監督は「プロに入ってから外野手に転向したので、ゴールデングラブ",
-      "link": "https://news.yahoo.co.jp/articles/3690a9ffef9429ed988975145229361a01b9c4dc?source=rss",
-      "pubDate": "2026-11-26T20:30:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "giants"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/3690a9ffef9429ed988975145229361a01b9c4dc?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "西武・滝沢が4000万円増で更改 来季は成績も年俸も“キャリアハイ”狙う(スポニチアネックス)",
-      "summary": "西武・滝沢は4000万円増の年俸7200万円で契約を更改した。「しっかりと評価していただけた。来季ももっと頑張ろうという気持ちになった」と笑顔を見せた。 今季は123試合で初の規定打席に達し、自己最高",
-      "link": "https://news.yahoo.co.jp/articles/859b59e2d01c8ec48b53581e9204654498a404c2?source=rss",
-      "pubDate": "2026-11-26T20:30:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "lions"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/859b59e2d01c8ec48b53581e9204654498a404c2?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "巨人 ドラ1横浜・織田と初面談 松井監督の現役時代の背番「55」＆90ページ資料提示(スポニチアネックス)",
-      "summary": "巨人が26日、ドラフト1位指名した横浜（神奈川）の織田翔希投手（18）と横浜市内の同校グラウンドで入団交渉を行い、松井秀喜新監督（52）が現役時代に背負った背番号「55」を提示した。初の直接面談で、米",
-      "link": "https://news.yahoo.co.jp/articles/d30e68aa10fab80dbe42dc753692963323bd1dbb?source=rss",
-      "pubDate": "2026-11-26T20:30:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "giants",
-        "baystars"
-      ],
-      "topics": [
-        "draft",
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/d30e68aa10fab80dbe42dc753692963323bd1dbb?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "ヤクルト・池山監督 巨人・松井新監督に対抗心「より注目されると思うのでしっかり準備」(スポニチアネックス)",
-      "summary": "明治記念館でヤクルトの球団納会が行われ、池山監督ら首脳陣、選手、招待客含め約700人が出席した。 池山監督は「セ・リーグは新しい野球にもなるし、監督が代わった球団もある。東京シリーズも何試合かある。よ",
-      "link": "https://news.yahoo.co.jp/articles/4641bd6c0f820f39e1532b7be8126a6ba5177991?source=rss",
-      "pubDate": "2026-11-26T20:30:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "swallows",
-        "giants"
-      ],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/4641bd6c0f820f39e1532b7be8126a6ba5177991?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "巨人の担当スカウトも思わず苦笑 ドラフト前の面談で泉口友汰が口にした意外すぎる一言(スポーツ報知)",
-      "summary": "セ、パ両リーグの守備の名手に贈られる「第５５回三井ゴールデン・グラブ賞」の表彰式が２６日、都内のホテルで開かれた。巨人の泉口友汰内野手（２７）がセ・リーグ遊撃手部門で２年連続２度目の受賞。前日、２５日",
-      "link": "https://news.yahoo.co.jp/articles/06cbe62a5a612823b47881ae25f11f577d33e559?source=rss",
-      "pubDate": "2026-11-26T20:20:03.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/06cbe62a5a612823b47881ae25f11f577d33e559?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【巨人】織田翔希に背番号「５５」提示は母親＆恩師狙いか 松井監督〝直接出馬〟で畳みかける(東スポWEB)",
-      "summary": "巨人が高校球界の至宝獲得へ、球団の歴史をも背負った切り札を繰り出した。26日、ドラフト1位指名した織田翔希投手（18＝横浜高）の入団交渉で神奈川県内の同校グラウンドを訪問。独自の育成プランに加え、松井",
-      "link": "https://news.yahoo.co.jp/articles/29208886781a65b5ddccd3b2233d406e15e1c2ae?source=rss",
-      "pubDate": "2026-11-26T20:15:32.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "trade",
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/29208886781a65b5ddccd3b2233d406e15e1c2ae?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【ソフトバンク】周東佑京「出続けて獲れなかったら引退」 3年連続GG賞で完全無欠への誓い(東スポWEB)",
-      "summary": "完全無欠の中堅守備を目指す。ソフトバンクの周東佑京外野手（30）が26日に東京都内で開かれた「第55回三井ゴールデン・グラブ賞」の表彰式に出席。外野手部門で3年連続3回目の受賞となった30歳は「この賞",
-      "link": "https://news.yahoo.co.jp/articles/1ada01d9b7e3cf3e8af5af63a019fec4eaaeacdf?source=rss",
-      "pubDate": "2026-11-26T20:15:32.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "hawks"
-      ],
-      "topics": [
-        "retirement"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/1ada01d9b7e3cf3e8af5af63a019fec4eaaeacdf?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【阪神】ＧＧ賞 森下翔太の「守備スタイル」 スーツの裏地でも〝名手〟ぶりサラリ(東スポWEB)",
-      "summary": "阪神・森下翔太外野手（26）が26日に都内のホテルで行われた「第55回三井ゴールデン・グラブ（GG）賞」表彰式に出席。2年連続2度目の受賞となり「素直にうれしいですね。打撃だけって思われがちなところを",
-      "link": "https://news.yahoo.co.jp/articles/381dea1b63f5a366ca7760afc01d4f3a9a573ae9?source=rss",
-      "pubDate": "2026-11-26T20:15:32.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/381dea1b63f5a366ca7760afc01d4f3a9a573ae9?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "好投なのに勝てない…中日、打線の援護に恵まれなかった歴代投手6人",
-      "summary": "中日ドラゴンズは2026年シーズンを60勝81敗2分けで終え、セ・リーグ最下位に沈んだ。チーム打率はリーグ5位の.228、得点は同4位の478。投手が試合をつくっても、わずかな失点が勝敗を分けることがある。今回は、中日時代に打線の援護が得ら…",
-      "link": "https://www.baseballchannel.jp/npb/221658/",
-      "pubDate": "2026-11-26T20:00:19.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "dragons"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/221658/"
-        }
-      ]
-    },
-    {
-      "title": "【阪神】GG賞のド派手衣装選手のスタイリストは…近本光司だった！「彼らしく続けてほしい」(日刊スポーツ)",
-      "summary": "あのド派手衣装選手のスタイリストは母校の先輩だった！ リーグ連覇を果たした阪神の優勝祝賀会が26日、大阪市内のホテルで行われ、阪神近本光司外野手（32）が、同日行われたゴールデングラブ賞の表彰式に参加",
-      "link": "https://news.yahoo.co.jp/articles/c57e9d69c85d3096e0005d255a28c06256c15e22?source=rss",
-      "pubDate": "2026-11-26T20:00:06.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/c57e9d69c85d3096e0005d255a28c06256c15e22?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【ゴールデングラブ賞】DeNA移籍の宗佑磨、ファン慮る「最後、ごあいさつできて良かった」(日刊スポーツ)",
-      "summary": "＜三井ゴールデン・グラブ賞表彰式＞◇26日◇東京都内 オリックスから国内フリーエージェント（FA）権を行使してDeNAへの移籍を決断した宗佑磨内野手（30）が表彰式に出席した。【写真】若月健矢、紅林弘",
-      "link": "https://news.yahoo.co.jp/articles/c2e58eb3bdd2d8fd7cdc2a82355e751129b662cc?source=rss",
-      "pubDate": "2026-11-26T20:00:06.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "baystars"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/c2e58eb3bdd2d8fd7cdc2a82355e751129b662cc?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【阪神】森下翔太が「チーム上林」で共闘！「マサも含めてもっとコミュニケーションを取って」(日刊スポーツ)",
-      "summary": "阪神森下翔太外野手（26）が“チーム上林”で共闘を誓った。同じ野球ジムに通い、オフの自主トレも共にしてきた、上林誠知外野手（31）が中日からFAで加入。発表前に電話をもらい「『行くことになった』という",
-      "link": "https://news.yahoo.co.jp/articles/2ee99ca221c59804bd47a9c5f1467f62f3859b3c?source=rss",
-      "pubDate": "2026-11-26T20:00:05.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/2ee99ca221c59804bd47a9c5f1467f62f3859b3c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【阪神】高橋遥人「すごい人たちに選んでいただいて光栄」満場一致でJERAセ年間大賞受賞(日刊スポーツ)",
-      "summary": "阪神高橋遥人投手（31）が26日、兵庫・西宮市内で行われた「JERAセ・リーグAWARD 年間大賞」授賞式に出席した。【写真】プレゼンターの鳥谷敬氏と記念写真に納まる高橋遥人 選考委員6人の満場一致で",
-      "link": "https://news.yahoo.co.jp/articles/b8a09755204221bf26a7a2b0b7d2190a7c7e0860?source=rss",
-      "pubDate": "2026-11-26T20:00:04.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/b8a09755204221bf26a7a2b0b7d2190a7c7e0860?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【ゴールデングラブ賞】オリックス紅林弘太郎「源田さんが現役のうちに２年連続取れてうれしい」(日刊スポーツ)",
-      "summary": "＜三井ゴールデン・グラブ賞表彰式＞◇26日◇東京都内 オリックスからパ・リーグ最多の3選手が受賞した。遊撃手部門は紅林弘太郎内野手（24）が、2年連続2度目の受賞。今季リーグトップの守備率9割9分1厘",
-      "link": "https://news.yahoo.co.jp/articles/0a60f1da0f23fe92446a2c969a8c9312347b0838?source=rss",
-      "pubDate": "2026-11-26T20:00:03.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "buffaloes"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/0a60f1da0f23fe92446a2c969a8c9312347b0838?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【ゴールデングラブ賞】オリックス若月健矢「日本代表に入りたいっていう気持ちは強い」一問一答(日刊スポーツ)",
-      "summary": "＜三井ゴールデン・グラブ賞表彰式＞◇26日◇東京都内 オリックスからパ・リーグ最多の3選手が受賞した。捕手部門の若月健矢（31）は2年連続3度目。過去に3度受賞した捕手は4人しかおらず、史上5人目の快",
-      "link": "https://news.yahoo.co.jp/articles/6450e51dcffb2373df7a651e6f1886d37b2039d1?source=rss",
-      "pubDate": "2026-11-26T20:00:03.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "buffaloes"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/6450e51dcffb2373df7a651e6f1886d37b2039d1?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【阪神】伏見寅威が上林の加入歓迎「同じ怪我した人の絆深い」石井も含めアキレス腱断裂から再起(日刊スポーツ)",
-      "summary": "阪神伏見寅威捕手（36）がFA加入する上林誠知外野手（31）を歓迎した。大阪市内のホテルで26日、リーグ優勝祝賀会に参加。意外なつながりを明かした。 上林はソフトバンク時代の22年に右アキレス腱（けん",
-      "link": "https://news.yahoo.co.jp/articles/531897292f452aca98aeca0d492ef8f77f1fbb0a?source=rss",
-      "pubDate": "2026-11-26T20:00:01.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/531897292f452aca98aeca0d492ef8f77f1fbb0a?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "広島森浦大輔5500万円増、中日大野雄大4000万円増 ダウンは…／26日契約更改まとめ(日刊スポーツ)",
-      "summary": "26日は広島、ヤクルト、中日、ソフトバンク、西武、日本ハム、オリックス、ロッテ、楽天の9球団で契約更改が行われた。金額的にもっとも昇給したのは、5500万円アップの1億6500万円で更改した広島森浦大",
-      "link": "https://news.yahoo.co.jp/articles/8d0683e2728e67c210372bc8ddc603213f5588f1?source=rss",
-      "pubDate": "2026-11-26T19:55:01.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "carp",
-        "dragons"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/8d0683e2728e67c210372bc8ddc603213f5588f1?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【巨人】西舘勇陽が来季HQSの数を意識「規定に乗れば、タイトルの部分にも食い込んでいける」(日刊スポーツ)",
-      "summary": "巨人西舘勇陽投手（24）が来季のタイトル奪取を掲げた。 町田市立南第一小で6年生の授業に参加。生徒に目標設定の大事さを説いたが、自身の来季は「ハイクオリティースタート（7回以上自責点2以内＝HQS）の",
-      "link": "https://news.yahoo.co.jp/articles/6899f61590562260e6abc38bc4f05dafbda4386b?source=rss",
-      "pubDate": "2026-11-26T19:55:01.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "giants"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/6899f61590562260e6abc38bc4f05dafbda4386b?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【日本ハム】ノーノー細野晴希「秘めているだけじゃ…」「批判覚悟」で将来的な米球界挑戦を表明(日刊スポーツ)",
-      "summary": "日本ハム細野晴希投手（24）が26日、エスコンフィールドで契約更改交渉に臨み、1500万円増の3200万円でサインした。今季、本拠地開幕戦となった3月31日ロッテ戦で、球団史上7人目のノーヒットノーラ",
-      "link": "https://news.yahoo.co.jp/articles/4b61ef0457459041d7122732dafd58e02c11178c?source=rss",
-      "pubDate": "2026-11-26T19:55:00.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "fighters"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/4b61ef0457459041d7122732dafd58e02c11178c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "「風格を感じる美しさ」 グラビア話題の美女アナ…NPBイベント降臨、肩出しドレスが「お似合い」",
-      "summary": "日本野球機構が主催する「NPB AWARDS 2026 supported by リポビタンD」が25日、都内のホテルで開催された。今季のプロ野球界を彩ったスター選手たちが集結する華やかな表彰式の舞台で、元NHKアナウンサーの中川安奈さんが…",
-      "link": "https://full-count.jp/2026/11/27/post2050844/",
-      "pubDate": "2026-11-26T19:50:00.000Z",
-      "source": "Full-Count（プロ野球）",
-      "sourceId": "full-count-npb",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Full-Count（プロ野球）",
-          "sourceId": "full-count-npb",
-          "link": "https://full-count.jp/2026/11/27/post2050844/"
         }
       ]
     }
