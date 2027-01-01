@@ -1,7 +1,83 @@
 {
-  "generatedAt": "2027-01-01T10:29:41.812Z",
-  "count": 2289,
+  "generatedAt": "2027-01-01T18:24:58.043Z",
+  "count": 2285,
   "items": [
+    {
+      "title": "【ホークス】パ4連覇とその先へ…自主トレ3施設提携、コーディネーター担当細分化(スポーティングニュース日本版)",
+      "summary": "パ・リーグ3連覇、2年連続で日本一に輝いた福岡ソフトバンクホークスが、さらなる選手の競技力向上に向け、外部の専門機関との連携を進めている。鷹の新施設「R&Dラボ」とは一方、球団内では2027年シーズン",
+      "link": "https://news.yahoo.co.jp/articles/2e36161660beae0d832bca9ea093123aa2f3fa08?source=rss",
+      "pubDate": "2027-01-01T14:31:37.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "hawks"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/2e36161660beae0d832bca9ea093123aa2f3fa08?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "兄が明かす巨人・松井監督への思い 泰然自若は幼少期から 「何事も自分で決めるタイプ」 就任報告は当日(スポニチアネックス)",
+      "summary": "ニッポン放送「ショウアップナイター新春スペシャル 松井秀喜 背番号90 その先へ」（後12・00）が1日に放送され、巨人・松井秀喜監督（52）の4歳上の兄で、1級建築士の利喜（としき）さんが電話出演。",
+      "link": "https://news.yahoo.co.jp/articles/a37b0b8cbd4a24cbe9e230a8ea66414176022293?source=rss",
+      "pubDate": "2027-01-01T13:58:51.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "giants"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/a37b0b8cbd4a24cbe9e230a8ea66414176022293?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "巨人・松井秀喜監督の凄み、元チームメートが語る 今だから分かるルーキー時代の“時間の使い方”の意味(スポニチアネックス)",
+      "summary": "ニッポン放送「ショウアップナイター新春スペシャル 松井秀喜 背番号90 その先へ」（後12・00）が1日に放送され、巨人・松井秀喜監督（52）が新人時代の1993年から97年まで5年間チームメートで、",
+      "link": "https://news.yahoo.co.jp/articles/2e5353c105ddfecb7ca6c447518b4071afa9c640?source=rss",
+      "pubDate": "2027-01-01T13:23:51.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "giants"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/2e5353c105ddfecb7ca6c447518b4071afa9c640?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】今年の年男は８人！梅野隆太郎＆岩崎優のベテランコンビに期待、立石正広の飛躍も不可欠(日刊スポーツ)",
+      "summary": "新年を迎え、日本の干支は「未（ひつじ）」に変わった。 ひつじ年生まれの虎戦士は計8人。91年生まれの岩崎優投手（35）、梅野隆太郎捕手（35）のベテランを先頭に、03年生まれの立石正広内野手（23）、",
+      "link": "https://news.yahoo.co.jp/articles/6600803df9a128a0a628315fff938fbfe4d49b04?source=rss",
+      "pubDate": "2027-01-01T11:00:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "tigers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/6600803df9a128a0a628315fff938fbfe4d49b04?source=rss"
+        }
+      ]
+    },
     {
       "title": "4番候補の助っ人が1年退団の“大誤算” ドラ1は2軍で防御率0.00も…オリ2026年補強の明暗",
       "summary": "岸田護監督の就任2年目となった2026年、オリックスは65勝76敗2分（勝率.461）のパ・リーグ4位に終わり、2年ぶりのBクラスに沈んだ。投打の主力に故障者が相次ぐ苦しい台所事情の中、シーズンを左右したのが新戦力の働きだった。岸田監督の続…",
@@ -160,8 +236,7 @@
       "source": "ベースボールチャンネル（プロ野球）",
       "sourceId": "baseballchannel-npb",
       "teams": [
-        "marines",
-        "carp"
+        "marines"
       ],
       "topics": [
         "trade",
@@ -172,11 +247,6 @@
           "name": "ベースボールチャンネル（プロ野球）",
           "sourceId": "baseballchannel-npb",
           "link": "https://www.baseballchannel.jp/npb/308289/"
-        },
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/4df9a0c45c525b8dba7c1793949bf602955ea32b?source=rss"
         }
       ]
     },
@@ -46430,174 +46500,6 @@
           "name": "ベースボールチャンネル（プロ野球）",
           "sourceId": "baseballchannel-npb",
           "link": "https://www.baseballchannel.jp/npb/304347/"
-        }
-      ]
-    },
-    {
-      "title": "約2カ月間で20試合連続無失点！ 巨人の“29歳左腕”が契約更改 「最終的には勝ちパターンをつかみとれるように」",
-      "summary": "読売ジャイアンツの森田駿哉投手が2日、2027年シーズンに向けて契約更改を行った。",
-      "link": "https://www.baseballchannel.jp/npb/304327/",
-      "pubDate": "2026-12-02T12:15:14.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/304327/"
-        }
-      ]
-    },
-    {
-      "title": "【今日の阪神タイガース】12月2日に発表された契約更改選手一覧",
-      "summary": "阪神タイガースは2日、契約更改を行った選手を以下のとおりで正式発表した。",
-      "link": "https://www.baseballchannel.jp/npb/304294/",
-      "pubDate": "2026-12-02T12:00:52.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/304294/"
-        }
-      ]
-    },
-    {
-      "title": "通算168HはNPB歴代9位…！巨人、ブルペン支える“変則左腕”が契約更改 今季防御率2.70",
-      "summary": "読売ジャイアンツの高梨雄平投手が2日、2027年シーズンに向けて契約更改を行った。",
-      "link": "https://www.baseballchannel.jp/npb/304339/",
-      "pubDate": "2026-12-02T12:00:51.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/304339/"
-        }
-      ]
-    },
-    {
-      "title": "自己最多103試合で開花期待も…巨人、期待の“ドラ3主軸候補”が契約更改 今季打率.191と苦戦",
-      "summary": "読売ジャイアンツの中山礼都外野手が2日、2027年シーズンに向けて契約更改を行った。",
-      "link": "https://www.baseballchannel.jp/npb/304323/",
-      "pubDate": "2026-12-02T11:50:28.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/304323/"
-        }
-      ]
-    },
-    {
-      "title": "【今日の読売ジャイアンツ】12月2日に発表された契約更改選手一覧",
-      "summary": "読売ジャイアンツは2日、契約更改を行った選手を以下のとおりで正式発表した。",
-      "link": "https://www.baseballchannel.jp/npb/304332/",
-      "pubDate": "2026-12-02T11:30:28.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/304332/"
-        }
-      ]
-    },
-    {
-      "title": "【今日の埼玉西武ライオンズ】12月2日に発表された契約更改選手一覧",
-      "summary": "埼玉西武ライオンズは2日、契約更改を行った選手を以下のとおりで正式発表した。",
-      "link": "https://www.baseballchannel.jp/npb/304300/",
-      "pubDate": "2026-12-02T11:15:14.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "lions"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/304300/"
-        }
-      ]
-    },
-    {
-      "title": "高卒8年目で自己最多6発！ 巨人、定着期待の“スラッガー候補”が契約更改 来季DH導入でチャンス増加へ…？",
-      "summary": "読売ジャイアンツの増田陸内野手が2日、2027年シーズンに向けて契約更改を行った。",
-      "link": "https://www.baseballchannel.jp/npb/304315/",
-      "pubDate": "2026-12-02T11:15:02.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "giants"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/304315/"
-        }
-      ]
-    },
-    {
-      "title": "阪神、“7色の変化球を操る150キロ右腕”と仮契約 天理大で通算24勝の実力派ドラ5",
-      "summary": "阪神タイガースは2日、2026年ドラフト5位で指名した天理大の的場吏玖投手と入団交渉を行い、仮契約を結んだと発表した。",
-      "link": "https://www.baseballchannel.jp/npb/304310/",
-      "pubDate": "2026-12-02T10:30:07.000Z",
-      "source": "ベースボールチャンネル（プロ野球）",
-      "sourceId": "baseballchannel-npb",
-      "teams": [
-        "tigers"
-      ],
-      "topics": [
-        "draft"
-      ],
-      "sources": [
-        {
-          "name": "ベースボールチャンネル（プロ野球）",
-          "sourceId": "baseballchannel-npb",
-          "link": "https://www.baseballchannel.jp/npb/304310/"
         }
       ]
     }
